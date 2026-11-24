@@ -16,6 +16,10 @@
 | 05 | [NPU 架构与 Ascend 编程](slides/05-ascend-programming.pdf) |
 | 06 | [机器学习编译](slides/06-ml-compilation.pdf) |
 | 07 | [大语言模型导论与通用优化](slides/07-introduction-llm.pdf) |
+| 08 | [注意力计算优化](slides/08-attention-optimizations.pdf) |
+| 09 | [集合通信](slides/09-collective-communications.pdf) |
+
+11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。
 
 ## 课堂小测
 
