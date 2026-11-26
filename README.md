@@ -5,7 +5,7 @@
 | 课程 | 资料 |
 | --- | --- |
 | [信息科学理论](courses/information-theory/) | 课件、教材、小测题目、阅读对照 |
-| [人工智能系统](courses/ai-systems/) | 课件（00–09）、课堂小测及解答、第一次作业要求与原始材料 |
+| [人工智能系统](courses/ai-systems/) | 课件（00–10）、课堂小测及解答、两次作业与原始材料 |
 | 高级机器学习及深度学习应用 | 待收录 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业 |
 
@@ -14,5 +14,6 @@
 | 课程 | 事项 | 时间 |
 | --- | --- | --- |
 | 人工智能系统（MLSys） | [第一次作业（CSA）](courses/ai-systems/assignments/01-csa/)提交截止 | 2026 年 11 月 15 日（周日）23:59:59（已截止） |
+| 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（北京时间） |
 | 数值计算 | [第五章至第七章作业](courses/numerical-calculation/assignments/chapters-5-7/)提交截止 | 2026 年 12 月 4 日 24:00（12 月 5 日 00:00） |
 | 数值计算 | 期末考试 | 预计在考试周举行，较可能安排在第 17 周，时长约 2 小时。具体日期和时段待定。 |

@@ -18,6 +18,7 @@
 | 07 | [大语言模型导论与通用优化](slides/07-introduction-llm.pdf) |
 | 08 | [注意力计算优化](slides/08-attention-optimizations.pdf) |
 | 09 | [集合通信](slides/09-collective-communications.pdf) |
+| 10 | [并行化与训练（一）](slides/10-model-parallelism-1.pdf) |
 
 11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。
 
@@ -36,3 +37,7 @@
 作业包包含讲解 PDF、代码框架、公开测试、环境配置及DeepSeek 参考代码。解压后的 `handout/README.md` 为作业说明，`reference/deepseek_v4/` 附来源说明与 LICENSE。
 
 第一次作业的提交入口以课程通知为准。
+
+## 第二次作业 · 集合通信
+
+[作业材料与提交要求](assignments/02-collective-communications/)
