@@ -2,7 +2,7 @@
 
 2026 年秋季学期
 
-- [课件](slides/) · 课程概述（01）、信息度量（02a–02c）、信息论选讲之一（03a–03b）、信息论选讲之二（04）、[率失真理论（05）](slides/Lect.05-率失真理论.pdf)、最小描述长度（[06a](slides/Lect.06a-MDL.pdf)、[06b](slides/Lect.06b-MDL.pdf)）、[Fisher 信息（07）](slides/Lect.07-Fisher-Information.pdf)、[信号处理之一（08）](slides/Lect.08-信号处理之一.pdf)
+- [课件](slides/) · 课程概述（01）、信息度量（02a–02c）、信息论选讲之一（03a–03b）、信息论选讲之二（04）、[率失真理论（05）](slides/Lect.05-率失真理论.pdf)、最小描述长度（[06a](slides/Lect.06a-MDL.pdf)、[06b](slides/Lect.06b-MDL.pdf)）、[Fisher 信息（07）](slides/Lect.07-Fisher-Information.pdf)、[信号处理之一（08）](slides/Lect.08-信号处理之一.pdf)、[信号处理之二（09）](slides/Lect.09-信号处理之二.pdf)
 - [课堂小测](quizzes.md) · Quiz 01 按回忆记录，Quiz 02–06 据课堂投影照片转录，Quiz 07–08 按题面文本收录，Quiz 09–10 据课堂投影照片转录。
 - 第 08 讲课后参考：[傅里叶变换演示（BrainStation）](https://www.youtube.com/watch?v=PcYFnVBS_bg)。
 
@@ -27,4 +27,4 @@
 | Quiz 07 | 最小描述长度（MDL）、信源编码、信道编码与率失真 | [Lecture 06a](slides/Lect.06a-MDL.pdf) · 第 30 页（MDL 原理）、第 34–37 页（两部分编码）；[Lecture 05](slides/Lect.05-率失真理论.pdf) · 第 9–14 页（率失真编码、函数与定理） | Cover & Thomas §14.13（MDL）、第 5、7、10 章（编码与率失真） |
 | Quiz 08 | Fisher 信息的两种等价表示、得分函数 | [Lecture 07](slides/Lect.07-Fisher-Information.pdf) · 第 8 页（得分函数）、第 11 页（Fisher 信息的定义）、第 15 页（两种等价形式） | Cover & Thomas §11.10（公式 11.270）、习题 11.19 |
 | Quiz 09 | 傅里叶变换的时移定理、矩形窗频谱 | [Lecture 08](slides/Lect.08-信号处理之一.pdf) · PDF 第 27 页（变换定义）、第 31 页（方波频谱）、第 35 页（时移定理） | — |
-| [Quiz 10](quizzes.md#quiz-10) | 离散信号的周期、奈奎斯特频率 | 课堂投影页脚 74 | — |
+| [Quiz 10](quizzes.md#quiz-10) | 离散信号的周期、奈奎斯特频率 | [Lecture 09](slides/Lect.09-信号处理之二.pdf) · PDF 第 13–15 页（离散周期信号）、第 39 页（奈奎斯特频率）。小测投影页脚 74 | — |
