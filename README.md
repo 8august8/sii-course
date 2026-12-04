@@ -7,7 +7,7 @@
 | [信息科学理论](courses/information-theory/) | 课件、教材、小测题目、阅读对照 |
 | [人工智能系统](courses/ai-systems/) | 课件（00–11）、课堂小测及解答、两次作业与原始材料 |
 | 高级机器学习及深度学习应用 | 待收录 |
-| [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业 |
+| [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课程主题 |
 
 ## 课程安排
