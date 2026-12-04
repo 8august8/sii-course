@@ -19,6 +19,7 @@
 | 08 | [注意力计算优化](slides/08-attention-optimizations.pdf) |
 | 09 | [集合通信](slides/09-collective-communications.pdf) |
 | 10 | [并行化与训练（一）](slides/10-model-parallelism-1.pdf) |
+| 11 | [并行化与训练（二）](slides/11-model-parallelism-2.pdf) |
 
 11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。
 
