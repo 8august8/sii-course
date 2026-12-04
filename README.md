@@ -9,6 +9,7 @@
 | 高级机器学习及深度学习应用 | 待收录 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课程主题 |
+| [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、首课手写讲义 |
 
 ## 课程安排
 
