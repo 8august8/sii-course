@@ -199,3 +199,39 @@ $$
    0, & |f|\geq 1.
    \end{cases}
    $$
+
+## Quiz 11
+
+选做下面 1 个题目。
+
+$$
+\begin{aligned}
+x_{k+1}&=\Phi_k x_k+u_k,\\
+z_k&=H_k x_k+w_k.
+\end{aligned}
+$$
+
+### 题目一
+
+Derive the solution $K=(W^T Q^{-1}W)^{-1}W^T Q^{-1}$ to the following problem.
+
+$$
+\begin{aligned}
+\arg\min_K\quad &\operatorname{Trace}(KQK^T)\\
+\text{s.t.}\quad &KW=I.
+\end{aligned}
+$$
+
+### 题目二
+
+For the general Kalman Filter problem, given measurement history $Z_{k-1}=\lbrace z_0,z_1,z_2,\ldots,z_{k-1}\rbrace$, derive the following equations for prediction and update.
+
+$$
+\begin{aligned}
+P(x_k\mid Z_{k-1})&=\int p(x_k\mid x_{k-1})p(x_{k-1}\mid Z_{k-1})\,dx_{k-1}
+&&\text{prediction},\\
+P(x_k\mid Z_k)&=\frac{P(z_k\mid x_k)P(x_k\mid Z_{k-1})}
+{\int p(z_k\mid x_k)p(x_k\mid Z_{k-1})\,dx_k}
+&&\text{update/correction}.
+\end{aligned}
+$$
