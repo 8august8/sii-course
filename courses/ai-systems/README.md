@@ -20,12 +20,15 @@
 | 09 | [集合通信](slides/09-collective-communications.pdf) |
 | 10 | [并行化与训练（一）](slides/10-model-parallelism-1.pdf) |
 | 11 | [并行化与训练（二）](slides/11-model-parallelism-2.pdf) |
+| 12 | [大语言模型推理服务（一）](slides/12-llm-serving-1.pdf) |
 
-11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。
+11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。12 月 10 日课堂涉及第 12 讲第 37–42 页的前缀缓存与 Mooncake。
 
 ## 课堂小测
 
 [10 月 29 日随堂小测及解答（PDF）](quizzes/02-04-classroom-quiz-with-solutions.pdf) · 第 02–04 讲，自动微分、硬件加速与 CUDA 编程。
+
+12 月 17 日（周四）进行随堂闭卷小测，范围为 10 月 29 日小测之后至 12 月 10 日的课程内容。答卷须上交评分，成绩不计入总评，但会影响出勤考核。请假须提供有效材料并与助教沟通。
 
 ## 第一次作业 · CSA
 
