@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>System4AI · 第二次小测模拟 B 卷</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-padding-top:78px}
+body{margin:0;color:#1b2638;background:#f6f6f1;font:16px/1.72 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+main,nav{max-width:860px;margin:auto;padding:0 24px}
+header{background:#1b2a41;color:#fff;position:sticky;top:0;z-index:2;border-bottom:2px solid #d4a017}
+nav{display:flex;align-items:center;gap:14px;padding-block:12px;font-variant-numeric:tabular-nums}
+nav strong{margin-right:auto;letter-spacing:.3px}
+nav .badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:#324a6d;color:#f6e2a1;letter-spacing:.8px}
+button{font:inherit;border:0;background:#24476e;color:#fff;border-radius:6px;padding:6px 14px;cursor:pointer}
+button:hover{background:#1c3857}
+nav button{background:#f3d273;color:#1b2638;font-weight:600}
+nav button:hover{background:#e7c04f}
+nav button:disabled{opacity:.6;cursor:default}
+main{padding-bottom:44px}
+small.kicker{display:block;margin-top:34px;font-size:13px;letter-spacing:2px;font-weight:700;color:#8a5a00}
+h1{font:700 clamp(25px,4.8vw,36px)/1.25 system-ui,-apple-system,sans-serif;margin:10px 0 12px}
+.lead{color:#415064;margin:8px 0 22px}
+.contents{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.contents a{color:#1b3a5c;text-decoration:none;border:1px solid #c3cdd8;background:#fff;padding:3px 10px;border-radius:5px;font-size:14px;font-variant-numeric:tabular-nums}
+.contents a:hover,.contents a:focus{background:#e4ecf4}
+.contents button{font-size:14px;margin-left:auto;padding:4px 12px}
+article{border-top:1px solid #c5ccd4;padding:22px 0}
+h2{font-size:19px;margin:0 0 10px;color:#162438}
+h3{font-size:18px;line-height:1.5;margin:14px 0 8px;color:#163454}
+h4{font-size:15.5px;margin:1.2em 0 4px;color:#1f354d}
+.stem p{margin:.55em 0}
+.stem ul{margin:.4em 0 .6em 1.25em;padding:0}
+.stem li{margin:.3em 0}
+code{font:14px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;background:#e9edf1;padding:1px 5px;border-radius:4px;color:#17293d}
+label.opt{display:block;cursor:pointer;background:#fff;border:1px solid #d4dce4;padding:8px 12px;border-radius:6px;margin:7px 0}
+label.opt:has(:checked){border-color:#24476e;background:#e6eef6}
+label.opt input{margin-right:10px;accent-color:#1b2a41}
+textarea,input{font:inherit;color:inherit;border:1px solid #b8c4d0;background:#fff}
+textarea{display:block;width:100%;min-height:98px;resize:vertical;margin:14px 0;padding:10px;border-radius:6px}
+.gridwrap{overflow-x:auto;margin:12px 0}
+.grid{display:grid;grid-template-columns:56px repeat(var(--n),minmax(31px,1fr));min-width:calc(56px + var(--n)*31px)}
+.grid input,.grid b{height:35px;text-align:center;font:13.5px/33px ui-monospace,SFMono-Regular,Menlo,monospace}
+.grid b{font-family:system-ui,-apple-system,sans-serif;font-weight:600;color:#273b52;background:#e7ecf2;border:1px solid #cfd8e1}
+.grid input{text-transform:uppercase;border-radius:0;padding:0;border:1px solid #cfd8e1;margin-left:-1px;margin-top:-1px}
+.grid input:focus{outline:2px solid #24476e;outline-offset:-2px;z-index:1;position:relative}
+.grid.seq{grid-template-columns:126px repeat(var(--n),minmax(52px,1fr));max-width:520px;min-width:0}
+.grid.seq input{text-transform:none}
+.grid.batch{grid-template-columns:72px repeat(var(--n),minmax(44px,1fr));max-width:440px;min-width:0}
+details{margin-top:14px;background:#eef2f6;border:1px solid #c6d2de;border-radius:6px;padding:0 18px;overflow:hidden}
+summary{cursor:pointer;color:#1b3a5c;font-weight:600;padding:11px 0}
+details[open]>summary{border-bottom:1px solid #c6d2de}
+details p{margin:.6em 0}
+.eq{font-variant-numeric:tabular-nums;line-height:1.85;padding:9px 14px;background:#fff;border-left:3px solid #24476e;margin:10px 0;overflow-x:auto}
+.tip{border-left:3px solid #c5841d;padding:8px 14px;background:#fff8ea;font-size:15px}
+.tip b{color:#7a4b00}
+.mark{border-top:1px solid #c6d2de;margin-top:16px;padding-top:12px;font-size:14px}
+.scoreline{margin:8px 0 16px;font-size:14px}
+input[type=number]{padding:3px 6px;width:66px;border-radius:4px}
+input[type=number]:invalid{outline:2px solid #b54023}
+.scroll{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;background:#fff}
+th,td{padding:7px 8px;border:1px solid #d0d8e0;text-align:center;white-space:nowrap;overflow-wrap:normal}
+th{font-weight:600;background:#e7ecf2}
+thead th{background:#dce4ec}
+table.compact{max-width:460px}
+.plan{table-layout:fixed;min-width:560px}
+.plan th,.plan td{padding:6px 1px;font-size:12.5px}
+.plan.wide{min-width:720px}
+td.F{color:#0b4a3e;background:#c2e7da;font-weight:700}
+td.B{color:#743500;background:#fce0c2;font-weight:700}
+td.idle{color:#94a1af}
+td.A{background:#cde6de;color:#104338;font-weight:700}
+td.Bv{background:#d4e3f7;color:#16396b;font-weight:700}
+td.C{background:#fde1bc;color:#6e3c09;font-weight:700}
+td.D{background:#e7daf7;color:#3f1d6b;font-weight:700}
+aside.summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 0 28px;border-top:2px solid #1b2a41}
+#total{font-weight:700;font-size:18px;margin:0;font-variant-numeric:tabular-nums}
+.bonus{margin-top:18px;padding:18px 20px;background:#f0efe8;border:1px dashed #b2aa96;border-radius:8px}
+.bonus h2{margin:0 0 6px;font-size:18px;color:#4a3d1f}
+.bonus .bnote{margin:0 0 12px;font-size:14px;color:#5d533c}
+.bonus .bitem{border-top:1px solid #d8d2c2;padding:12px 0 4px}
+.bonus .bitem:first-of-type{border-top:0}
+.bonus details{background:#faf9f4;border-color:#d8d2c2}
+nav select{font:inherit;background:#fff;color:#1b2a41;border:0;padding:5px;border-radius:5px}nav select:disabled{display:none}
+@media(max-width:580px){
+  nav .badge{display:none} nav{flex-wrap:wrap} nav select{font-size:14px}
+  main,nav{padding-inline:14px}
+  nav{gap:9px;font-size:14px}
+  body{font-size:15px}
+  details{padding:0 12px}
+  .contents button{margin-left:0}
+  .grid input{font-size:14px}
+}
+@media print{
+  header,.contents,details,aside.summary,small.kicker,.bonus{display:none!important}
+  body{background:#fff;font-size:12px}
+  main{max-width:none;padding:0}
+  article{break-inside:avoid;padding:10px 0}
+  textarea{min-height:56px}
+  label.opt{border:0;padding:2px 0;margin:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <strong>System4AI</strong>
+    <span class="badge">PAPER B · 强化</span>
+    <select id="minutes" aria-label="选择练习时长"><option value="45">45 分钟</option><option value="30">30 分钟</option></select>
+    <span id="clock">45:00</span>
+    <button id="start" type="button">开始计时</button>
+  </nav>
+</header>
+<main>
+  <small class="kicker">QUIZ 02 &nbsp;/&nbsp; 2026.12.17 &nbsp;/&nbsp; 强化补漏卷</small>
+  <h1>人工智能系统 · 闭卷模拟 B 卷</h1>
+  <p class="lead">自拟强化练习，非官方试题。建议用 45 分钟完整推导，也可选 30 分钟限时练习。共 11 题、50 分。1–4 单选，5–8 简答，9–11 写过程。分数化至最简。<br>1 MiB = 2²⁰ B，1 MB = 10⁶ B，1 GB = 10⁹ B，1 TB = 10¹² B，1 TFLOP = 10¹² FLOP。单文件离线运行，作答不自动保存。</p>
+
+  <div class="contents">
+    <a href="#q1">1</a><a href="#q2">2</a><a href="#q3">3</a><a href="#q4">4</a>
+    <a href="#q5">5</a><a href="#q6">6</a><a href="#q7">7</a><a href="#q8">8</a>
+    <a href="#q9">9</a><a href="#q10">10</a><a href="#q11">11</a>
+    <a href="#bonus">延伸</a>
+    <button class="toggle" type="button">展开全部解析</button>
+  </div>
+
+  <!-- Q1 -->
+  <article id="q1" class="scored">
+    <h2>1. 分块注意力与代数性质（2 分）</h2>
+    <div class="stem"><p>固定同一个 query、位置编码与掩码规则，将所有允许访问的 KV 位置划分为两个互不重叠的非空子集 <i>I</i> 与 <i>J</i>。下列说法<strong>正确</strong>的是：</p></div>
+    <label class="opt"><input type="radio" name="q1" value="A">A. 标准自注意力的输出向量满足 Attn(<i>I</i> ∪ <i>J</i>) = Attn(<i>I</i>) + Attn(<i>J</i>)，因此合并满足交换律与结合律。</label>
+    <label class="opt"><input type="radio" name="q1" value="B">B. 只要每块保存局部输出与块内最大分数 (<i>m<sub>I</sub></i>, <i>v<sub>I</sub></i>)，就能精确合并成全局输出，且合并满足交换律与结合律。</label>
+    <label class="opt"><input type="radio" name="q1" value="C">C. 带有对数指数和（LSE）的注意力状态 (<i>s<sub>I</sub></i>, <i>v<sub>I</sub></i>) 在合并运算下满足交换律与结合律。</label>
+    <label class="opt"><input type="radio" name="q1" value="D">D. 改用注意力状态 (<i>s<sub>I</sub></i>, <i>v<sub>I</sub></i>) 后，即使 <i>I</i> 与 <i>J</i> 存在重叠位置，也能精确合并为 <i>I</i> ∪ <i>J</i> 的结果。</label>
+    <details>
+      <summary>查看第 1 题解析</summary>
+      <h3>C &nbsp;状态 (<i>s<sub>I</sub></i>, <i>v<sub>I</sub></i>) 在互不重叠前提下可交换、可结合</h3>
+      <p><b>A 错。</b>向量加法本身可交换、可结合，但相加不会恢复全局归一化。若两块局部输出都是 3，正确的全局输出仍是 3，直接相加却得到 6。</p>
+      <p><b>B 错。</b>若块内的值都是 2，分数为 [0, 0] 和 [0, −ln 2] 的两种情形都有相同的局部输出 2、最大分数 0，指数和却分别为 2、1.5。与另一块合并时，它们所占的权重可能不同。</p>
+      <p><b>C 对。</b>令 Z = exp(LSE)，局部输出为 v。每块可以还原为 (Z, Zv)，即分母与未归一化分子。分别相加，再用总分子除以总分母，就能恢复全局输出。</p><div class="eq">v = (Z₁v₁ + Z₂v₂) / (Z₁ + Z₂)</div>
+      <p class="tip"><b>为何可以换序？</b>同一查询下，互不重叠的块各贡献一次分子与分母。精确算术下，先合并哪两块都一样。D 会重复计入重叠位置，无法保证结果正确。</p>
+      <p class="mark"><b>给分</b>：选 C 得 2 分。来源：07 p.24–25 · 11-12 01:06:22。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第1题自评" min="0" max="2" step="0.5"> / 2</p>
+    </details>
+  </article>
+
+  <!-- Q2 -->
+  <article id="q2" class="scored">
+    <h2>2. 循环重排与访存步长（2 分）</h2>
+    <div class="stem"><p>一维数组 <code>A[0..15]</code> 连续存储，执行 <code>A[4*io + ii] += 1</code>（<code>io</code>、<code>ii</code> 均取 <code>0..3</code>）。另有一个行主序（row-major）连续存储的 4×4 矩阵 <code>X</code> 及其不复制底层数据的转置视图 <code>T = X.T</code>。下列说法<strong>正确</strong>的是：</p></div>
+    <label class="opt"><input type="radio" name="q2" value="A">A. 将 <code>ii</code> 放外层、<code>io</code> 放内层时，内层相邻两次访问的下标间隔为 1 个元素，局部性最好。</label>
+    <label class="opt"><input type="radio" name="q2" value="B">B. 交换 <code>io</code> 与 <code>ii</code> 保持覆盖下标集合与语义不变；将 <code>io</code> 放外层、<code>ii</code> 放内层时相邻访问间隔为 1。</label>
+    <label class="opt"><input type="radio" name="q2" value="C">C. 遍历转置视图 <code>T[i, j]</code> 时，将列索引 <code>j</code> 放内层仍保持 1 个元素的相邻访问步长。</label>
+    <label class="opt"><input type="radio" name="q2" value="D">D. 将单层 16 次循环拆分为两层 <code>io</code> 与 <code>ii</code> 后，数组 <code>A</code> 的逻辑访存总次数会随之增加。</label>
+    <details>
+      <summary>查看第 2 题解析</summary>
+      <h3>B &nbsp;先看依赖与覆盖，再把小 stride 维放内层</h3>
+      <p>16 个下标 <code>4*io + ii</code> 互不重复且各更新一次，交换内外层不改变语义。<code>io</code> 在外、<code>ii</code> 在内时访问顺序为 0, 1, 2, 3, …，步长为 1。</p>
+      <p><b>A 错</b>：<code>ii</code> 在外、<code>io</code> 在内时访问顺序为 0, 4, 8, 12, …，步长为 4。<br>
+         <b>C 错</b>：<code>X</code> 的元素 stride 为 (4, 1)，转置视图 <code>T = X.T</code> 的 stride 为 (1, 4)，列索引 <code>j</code> 放内层步长为 4。<br>
+         <b>D 错</b>：拆分循环不改变逻辑访存总次数（仍为 16 次读 + 16 次写）。</p>
+      <p class="mark"><b>给分</b>：选 B 得 2 分。来源：06 p.29 · 11-05 01:16:51。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第2题自评" min="0" max="2" step="0.5"> / 2</p>
+    </details>
+  </article>
+
+  <!-- Q3 -->
+  <article id="q3" class="scored">
+    <h2>3. 交错流水线（Interleaved 1F1B）（2 分）</h2>
+    <div class="stem"><p>将 40 层模型部署在 <code>p = 4</code> 张卡的流水线并行中，从每卡 1 个连续 stage（10 层）改为每卡 <code>v = 2</code> 个虚拟 stage（每次 5 层）的 Interleaved 1F1B，保持微批数 <code>m</code> 与单微批大小不变。虚拟段按卡号 0、1、2、3 循环放置。假设各段均衡、微批数为 4 的正整数倍，按课件忽略通信耗时的理想模型，下列说法<strong>正确</strong>的是：</p></div>
+    <label class="opt"><input type="radio" name="q3" value="A">A. 理想 bubble overhead 降为原来的 1/2，每个微批前向经过的跨卡边界增多。</label>
+    <label class="opt"><input type="radio" name="q3" value="B">B. 跨卡通信次数与总通信量均保持不变，仅通过重排次序压缩了每张卡的等待气泡时间。</label>
+    <label class="opt"><input type="radio" name="q3" value="C">C. 每个单层矩阵乘（GEMM）的输入与权重形状都会缩小一半，从而更容易导致算力打不满。</label>
+    <label class="opt"><input type="radio" name="q3" value="D">D. 交错调度消除了流水线的预热与排空阶段，使总气泡时间在任意 <code>m</code> 下都严格降为 0。</label>
+    <details>
+      <summary>查看第 3 题解析</summary>
+      <h3>A　理想气泡开销减半，前向跨卡边界从 3 个增至 7 个</h3>
+      <div class="eq">普通 1F1B：(<i>p</i> − 1) / <i>m</i> &nbsp;→&nbsp; Interleaved 1F1B：(<i>p</i> − 1) / (<i>mv</i>)</div>
+      <p><b>C 错。</b>每个虚拟段包含 5 层。拆分的是层序列，每层的输入宽度和微批大小不变，所以单层 GEMM 形状不变。<br>
+         <b>B 错。</b>原来走 0 → 1 → 2 → 3，共 3 次交接。现在走 0 → 1 → 2 → 3 → 0 → 1 → 2 → 3，共 7 次。若每次传同样大的激活，前向发送量变为原来的 7/3。实际消息条数还取决于是否打包。<br>
+         <b>D 错</b>：预热与排空只是变短，并未归零。</p>
+      <p class="mark"><b>给分</b>：选 A 得 2 分。来源：10 p.106–107 · 12-03 00:43:07、00:45:32。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第3题自评" min="0" max="2" step="0.5"> / 2</p>
+    </details>
+  </article>
+
+  <!-- Q4 -->
+  <article id="q4" class="scored">
+    <h2>4. 前缀缓存（Prefix Cache）与线性注意力（2 分）</h2>
+    <div class="stem"><p>同一因果自回归模型采用 block size = 4 的<strong>整块</strong>无损前缀缓存。已缓存请求 A 的 3 个完整块为 <code>[a b c d] | [e f g h] | [i j k l]</code>，新请求 B 为 <code>[a b c d] | [e f g X] | [i j k l]</code>（其余模型与位置配置相同）。下列说法<strong>正确</strong>的是：</p></div>
+    <label class="opt"><input type="radio" name="q4" value="A">A. B 可复用第 1 块与第 3 块共 8 个 token，因为两块文本与绝对位置一致，只需重算第 2 块。</label>
+    <label class="opt"><input type="radio" name="q4" value="B">B. B 可复用第 1 块全部及第 2 块前 3 个共 7 个 token，只需从差异位置 <code>X</code> 起重新计算。</label>
+    <label class="opt"><input type="radio" name="q4" value="C">C. 若换为固定状态的 Linear Attention，可直接从请求 A 的最终递推状态无损倒推出第 1 块结尾状态。</label>
+    <label class="opt"><input type="radio" name="q4" value="D">D. B 仅可复用第 1 块共 4 个 token；第 3 块虽文本相同，但因前面出现 <code>X</code>，无法保证整块所有层的 KV 都能无损复用。</label>
+    <details>
+      <summary>查看第 4 题解析</summary>
+      <h3>D　按完整前缀块匹配，只命中第 1 块</h3>
+      <p>前 7 个 token 相同，按 4 个一块向下取整，只能复用 4 个。第 2 块末尾出现 X，不能只复用其中 3 个（B 错）。第 3 块即使文本和位置相同，深层隐藏状态也可能受 X 影响，无法保证整块所有层的 KV 都相同（A 错）。</p>
+      <p class="tip"><b>边界条件。</b>如果第一层的 K、V 只取决于当前 token 和位置，它们仍可能相同。缓存规则要求整块跨层复用安全。仅凭线性注意力的最终状态通常也不能恢复任意中间状态，可以从较早的快照重放后续 token（C 错）。</p>
+      <p class="mark"><b>给分</b>：选 D 得 2 分。来源：12 p.41 · 12-10 01:23:34、01:35:49。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第4题自评" min="0" max="2" step="0.5"> / 2</p>
+    </details>
+  </article>
+
+  <!-- Q5 -->
+  <article id="q5" class="scored">
+    <h2>5. Varlen 打包边界与分块 Softmax 权重（4 分）</h2>
+    <div class="stem">
+      <p>（1）将三篇独立文档 <code>A = [A0, A1]</code>、<code>B = [B0, B1, B2]</code>、<code>C = [C0]</code> 展平打包，用于省略 BOS/EOS 的下一 token 预测训练。位置编号在每篇文档开头从 0 重新计数。写出 <code>cu_seqlens</code>、<code>max_seqlen</code>，以及对应的 6 个 <code>Position IDs</code> 和 6 个 <code>next-token targets</code>（不参与 loss 的位置用 <code>—</code> 表示）。（2 分）</p>
+    </div>
+    <div class="gridwrap">
+      <div class="grid seq" style="--n:6">
+        <b>Tokens</b><b>A0</b><b>A1</b><b>B0</b><b>B1</b><b>B2</b><b>C0</b>
+        <b>Position IDs</b><input aria-label="A0 pos" maxlength="4"><input aria-label="A1 pos" maxlength="4"><input aria-label="B0 pos" maxlength="4"><input aria-label="B1 pos" maxlength="4"><input aria-label="B2 pos" maxlength="4"><input aria-label="C0 pos" maxlength="4">
+        <b>Targets</b><input aria-label="A0 target" maxlength="4"><input aria-label="A1 target" maxlength="4"><input aria-label="B0 target" maxlength="4"><input aria-label="B1 target" maxlength="4"><input aria-label="B2 target" maxlength="4"><input aria-label="C0 target" maxlength="4">
+      </div>
+    </div>
+    <div class="stem">
+      <p>（2）固定同一个 query，某行缩放后的可见分数被分为互不重叠的两块 <i>A</i><sub>1</sub> = [0, 0]、<i>A</i><sub>2</sub> = [ln 2, ln 4]，对应标量值为 <i>V</i><sub>1</sub> = [2, 6]<sup>⊤</sup>、<i>V</i><sub>2</sub> = [12, 6]<sup>⊤</sup>。用两块各自的 log-sum-exp（<i>s</i><sub>1</sub>, <i>s</i><sub>2</sub>）写出 softmax([<i>A</i><sub>1</sub>, <i>A</i><sub>2</sub>]) [<i>V</i><sub>1</sub>; <i>V</i><sub>2</sub>] = <i>α</i> softmax(<i>A</i><sub>1</sub>)<i>V</i><sub>1</sub> + <i>β</i> softmax(<i>A</i><sub>2</sub>)<i>V</i><sub>2</sub> 中 <i>α</i>, <i>β</i> 的通用表达式，并求出本题的 <i>α</i>, <i>β</i> 与最终输出。（2 分）</p>
+    </div>
+    <textarea aria-label="第5题作答" placeholder="填写 cu_seqlens、max_seqlen 及第（2）问推导与结果"></textarea>
+    <details>
+      <summary>查看第 5 题解析</summary>
+      <h3>cu_seqlens = [0, 2, 5, 6]；α = 1/4, β = 3/4, 输出 = 7</h3>
+      <h4>① Varlen 打包边界</h4>
+      <p><code>cu_seqlens = [0, 2, 5, 6]</code>（是<strong>前缀和</strong>切分点，不是 <code>[2, 3, 1]</code>）；<code>max_seqlen = 3</code>。</p>
+      <div class="scroll"><table class="compact">
+        <thead><tr><th>Tokens</th><th>A0</th><th>A1</th><th>B0</th><th>B1</th><th>B2</th><th>C0</th></tr></thead>
+        <tbody>
+          <tr><th>Position IDs</th><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td><td>0</td></tr>
+          <tr><th>Targets</th><td>A1</td><td>—</td><td>B1</td><td>B2</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table></div>
+      <h4>② 用 LSE 写 α, β 并合并</h4>
+      <div class="eq">
+        <i>s</i> = ln(<i>e</i><sup><i>s</i><sub>1</sub></sup> + <i>e</i><sup><i>s</i><sub>2</sub></sup>)<br>
+        <i>α</i> = <i>e</i><sup><i>s</i><sub>1</sub> − <i>s</i></sup> = <i>e</i><sup><i>s</i><sub>1</sub></sup> / (<i>e</i><sup><i>s</i><sub>1</sub></sup> + <i>e</i><sup><i>s</i><sub>2</sub></sup>)，&nbsp;&nbsp;
+        <i>β</i> = <i>e</i><sup><i>s</i><sub>2</sub> − <i>s</i></sup> = <i>e</i><sup><i>s</i><sub>2</sub></sup> / (<i>e</i><sup><i>s</i><sub>1</sub></sup> + <i>e</i><sup><i>s</i><sub>2</sub></sup>)
+      </div>
+      <p>代入：<i>e</i><sup><i>s</i><sub>1</sub></sup> = <i>e</i><sup>0</sup> + <i>e</i><sup>0</sup> = 2，<i>e</i><sup><i>s</i><sub>2</sub></sup> = 2 + 4 = 6，故 <b>α = 2/8 = 1/4</b>，<b>β = 6/8 = 3/4</b>。</p>
+      <div class="eq">
+        <i>o</i><sub>1</sub> = (1×2 + 1×6) / 2 = 4，&nbsp;&nbsp;
+        <i>o</i><sub>2</sub> = (2×12 + 4×6) / 6 = 8<br>
+        <i>o</i> = (1/4)×4 + (3/4)×8 = 1 + 6 = <b>7</b>
+      </div>
+      <p class="tip"><b>自检</b>：整行直接算 softmax，权重 [1, 1, 2, 4]/8，点乘 [2, 6, 12, 6] 得 (2+6+24+24)/8 = 56/8 = 7。若误做简单平均 (4+8)/2 = 6 会出错。</p>
+      <p class="mark"><b>给分</b>：（1）<code>cu_seqlens</code> 与 <code>max_seqlen</code> 1 分，Position IDs 与 Targets 1 分；（2）通用表达式与 α, β 共 1 分，最终输出 7 得 1 分。来源：07 p.18–19、24 · 08 p.7。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第5题自评" min="0" max="4" step="0.5"> / 4</p>
+    </details>
+  </article>
+
+  <!-- Q6 -->
+  <article id="q6" class="scored">
+    <h2>6. MLA 与 DSA 的缓存存量与每步读量（4 分）</h2>
+    <div class="stem">
+      <p>考虑<strong>单层</strong>、单序列当前有 <code>N = 10</code> 个可见 token，所有缓存元素均为 <code>b = 2 B</code>（BF16）。设 KV 压缩潜变量维度 <i>d<sub>c</sub></i> = 8，RoPE key 维度 <i>d<sub>R</sub></i> = 4，索引键维度 <i>d<sub>I</sub></i> = 2，稀疏选择数 <code>k = 3</code>。</p>
+      <p>（1）在 MLA 中，每个 token 需要缓存哪两个张量（写名称或符号）？计算单层保留缓存字节数 <i>S</i><sub>MLA</sub>。（2 分）</p>
+      <p>（2）在 DSA（MLA 加 Lightning Indexer）中，每个 token 需要缓存哪三类张量？分别计算单层保留缓存字节数 <i>S</i><sub>DSA</sub> 与每生成一个输出 token 的理想读取字节数 <i>R</i><sub>DSA</sub>。（2 分）</p>
+    </div>
+    <textarea aria-label="第6题作答" placeholder="写下缓存张量与计算过程"></textarea>
+    <details>
+      <summary>查看第 6 题解析</summary>
+      <h3><i>S</i><sub>MLA</sub> = 240 B；<i>S</i><sub>DSA</sub> = 280 B；<i>R</i><sub>DSA</sub> = 112 B</h3>
+      <div class="scroll"><table>
+        <thead><tr><th>架构</th><th>每 token 缓存张量</th><th>存量 <i>S</i></th><th>每步读量 <i>R</i></th></tr></thead>
+        <tbody>
+          <tr><th>MLA</th><td>KV 潜变量 <i>c<sub>t</sub><sup>KV</sup></i>、RoPE key <i>k<sub>t</sub><sup>R</sup></i></td><td>2 × 10 × (8 + 4) = <b>240 B</b></td><td>240 B</td></tr>
+          <tr><th>DSA</th><td><i>c<sub>t</sub><sup>KV</sup></i>、<i>k<sub>t</sub><sup>R</sup></i>、索引键 <i>k<sub>t</sub><sup>I</sup></i></td><td>2 × 10 × (8 + 4 + 2) = <b>280 B</b></td><td>2 × [10×2 + min(10,3)×12] = <b>112 B</b></td></tr>
+        </tbody>
+      </table></div>
+      <p class="tip"><b>易错点</b>：① MLA 不缓存 <i>Q</i> 或 <i>c<sub>t</sub><sup>Q</sup></i>，且 <i>c<sub>t</sub><sup>KV</sup></i> 同时服务 K、V <strong>不要乘 2</strong>（若为 NoPE 如 Kimi-K3 则省去 <i>k<sub>t</sub><sup>R</sup></i>）。② DSA 省的是每步<strong>读取量</strong>而非<strong>存储量</strong>，全部历史条目仍须保留；读取时先扫完 <i>N</i> 个索引键，再取选中的 min(<i>N</i>, <i>k</i>) 条主 KV。</p>
+      <p class="mark"><b>给分</b>：（1）两个张量 1 分，240 B 1 分；（2）三类张量 0.5 分，280 B 0.5 分，112 B 1 分。来源：07 p.29–31、42–43。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第6题自评" min="0" max="4" step="0.5"> / 4</p>
+    </details>
+  </article>
+
+  <!-- Q7 -->
+  <article id="q7" class="scored">
+    <h2>7. ZeRO 与 TP+SP 的集合通信原语（4 分）</h2>
+    <div class="stem">
+      <p>（1）按课堂课件的每步通信模型，相比标准 DDP，ZeRO-1 使用哪<strong>两个</strong>集合通信（分别写明作用对象是梯度还是参数）？ZeRO-3 每个参数组在一步内只做一次前向和一次反向，前向后立即释放完整参数，反向前重新收集，不做激活重算。对同一个参数组，参数 <code>All-Gather</code> 在一个完整训练步中需要执行几次？（2 分）</p>
+      <p>（2）在 Megatron 风格的 <strong>TP + SP（Sequence Parallelism）</strong> 中，单个 Transformer 子层（如 Attention）在 <code>LayerNorm</code> 之后（进入列切前）与行切之后（进入 <code>Residual</code> 前）各有一处通信。请分别写出这两处通信在<strong>前向</strong>与<strong>反向</strong>中的集合通信原语名称，并说明与经典 TP 相比理想总通信量是否增加。（2 分）</p>
+    </div>
+    <textarea aria-label="第7题作答" placeholder="写下原语名称与判断"></textarea>
+    <details>
+      <summary>查看第 7 题解析</summary>
+      <h3>ZeRO-1 归约梯度、收集参数。ZeRO-3 在题设下每组收集两次</h3>
+      <h4>① ZeRO 通信</h4>
+      <p>ZeRO-1 用 <b>Reduce-Scatter</b> 把归约后的梯度分给各分片的负责人。各卡更新自己负责的参数后，用 <b>All-Gather</b> 让每张卡重新拿到完整参数。</p>
+      <p>ZeRO-3 在前向前收集一次该组参数，前向后释放完整副本，反向前还要再收集一次。因此是<b>每组两次</b>。如果一直保留完整参数直到反向，就不需要第二次收集。</p><h4>为什么参数项也要乘 q？</h4><p>设 k 为卡数，G、P 分别是完整梯度和参数的字节数，q = (k − 1)/k。按课件均匀分片模型，只统计每卡发给其他卡的字节。一次参数收集需要把本卡持有的 P/k 字节贡献给其余 k − 1 张卡，发送量为 qP。</p><div class="eq">DDP　2qG<br>ZeRO-1 / 2　q(G + P)<br>ZeRO-3　q(G + 2P)</div><p class="tip"><b>四卡验算。</b>令 G = P = 8 MiB，q = 3/4。每次归约分片或收集参数各发 6 MiB。DDP 和 ZeRO-1/2 每卡均发 12 MiB，ZeRO-3 每卡发 18 MiB。见课件 10 第 65、79 页。</p>
+      <h4>② TP + SP 单个子层前反向原语对照</h4>
+      <div class="scroll"><table class="compact">
+        <thead><tr><th>通信位置</th><th>前向（Forward）</th><th>反向（Backward）</th></tr></thead>
+        <tbody>
+          <tr><th>LayerNorm 后（列切前）</th><td><b>All-Gather</b></td><td><b>Reduce-Scatter</b></td></tr>
+          <tr><th>行切后（Residual 前）</th><td><b>Reduce-Scatter</b></td><td><b>All-Gather</b></td></tr>
+        </tbody>
+      </table></div>
+      <p>理想总通信量<b>不增加</b>：相当于把经典 TP 的 1 次 <code>All-Reduce</code> 拆成 1 次 <code>Reduce-Scatter</code> 与 1 次 <code>All-Gather</code>，顺便把 <code>LayerNorm</code> 的激活切分到各卡以省显存。</p>
+      <p class="mark"><b>给分</b>：（1）两原语及对象 1 分，2 次 1 分；（2）前向两处共 0.5 分，反向两处各 0.5 分共 1 分，通信量判断 0.5 分。来源：10 p.65 · 11 p.15–17。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第7题自评" min="0" max="4" step="0.5"> / 4</p>
+    </details>
+  </article>
+
+  <!-- Q8 -->
+  <article id="q8" class="scored">
+    <h2>8. Ulysses 与 Ring Attention 通信量对比（4 分）</h2>
+    <div class="stem">
+      <p><code>P = 4</code> 卡、总序列长度 <code>S = 2048</code> token、<code>H = 8</code> 个 MHA 头（无分组）、头维度 <code>d = 64</code>、BF16（<code>2 B</code>）、<code>batch = 1</code>，双向注意力，初始与结束均按序列维均分。仅统计前向中<strong>每卡发往其他 GPU 的字节数</strong>（不计留在本地的分片，不计接收）。</p>
+      <p>（1）使用 <strong>Ulysses</strong> 时，每卡总共发送多少 MiB？（2 分）</p>
+      <p>（2）使用 <strong>Ring Attention</strong> 时，每卡总共发送多少 MiB？若头数改为 <code>H = 2</code>（其余不变），两者在 <code>P = 4</code> 卡上各自是否还能直接均匀并行？简述原因。（2 分）</p>
+    </div>
+    <textarea aria-label="第8题作答" placeholder="写下计算过程与并行度判断"></textarea>
+    <details>
+      <summary>查看第 8 题解析</summary>
+      <h3>Ulysses：1.5 MiB；Ring Attention：3 MiB</h3>
+      <p>先算每卡本地单个张量（Q、K、V 或 O 之一）的大小：每卡有 2048 / 4 = 512 个 token。</p>
+      <div class="eq">单张量 = 512 × 8 × 64 × 2 B = 524,288 B = <b>0.5 MiB</b></div>
+      <div class="scroll"><table>
+        <thead><tr><th>方法与载荷</th><th>本地大小</th><th>远端比例 / 跳数</th><th>每卡发送</th></tr></thead>
+        <tbody>
+          <tr><th>Ulysses · QKV</th><td>3 × 0.5 = 1.5 MiB</td><td>3/4 发往他卡</td><td>1.125 MiB</td></tr>
+          <tr><th>Ulysses · Output</th><td>0.5 MiB</td><td>3/4 发往他卡</td><td>0.375 MiB</td></tr>
+          <tr><th>Ulysses 合计</th><td>—</td><td>两次 All-to-All</td><td><b>1.5 MiB</b>（3/2）</td></tr>
+          <tr><th>Ring · K 与 V</th><td>2 × 0.5 = 1.0 MiB</td><td>3 跳（<i>P</i> − 1）</td><td><b>3 MiB</b></td></tr>
+        </tbody>
+      </table></div>
+      <p><b>当 <code>H = 2 &lt; P = 4</code></b>：<b>Ulysses 不能</b>直接均匀并行（按 head 切分，要求 head 数能被并行度整除，否则需复制头）；<b>Ring Attention 可以</b>（按序列/上下文维切分，不受 head 数限制）。</p>
+      <p class="tip"><b>自检</b>：Ulysses 发送量更小（本例 1.5 vs 3 MiB），但 Ring 可用双缓冲把 KV 传输与计算重叠，且不受 head 数上限约束。</p>
+      <p class="mark"><b>给分</b>：（1）单张量大小与两项发送 1 分，合计 1.5 MiB 1 分；（2）3 MiB 1 分，<code>H = 2</code> 两者判断与理由 1 分。来源：11 p.35–36。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第8题自评" min="0" max="4" step="0.5"> / 4</p>
+    </details>
+  </article>
+
+  <!-- Q9 -->
+  <article id="q9" class="scored">
+    <h2>9. 集合通信时间、最优切包与树形归约（8 分）</h2>
+    <div class="stem">
+      <p>以下均假设链路带宽均等、无竞争、全双工（每卡每轮至多同时发送和接收各一次），忽略归约求和计算时间。</p>
+      <p>（1）<code>k = 4</code> 个 rank 串成链（0→1→2→3）做 Broadcast，消息总大小 <code>N = 180 MB</code>，单向带宽 <code>B = 10 GB/s</code>，先设启动开销 <i>α</i> = 0。不切包（<code>S = 1</code>）时总耗时多少 ms？切为 <code>S</code> 个等长包时，写出总耗时表达式，并说明「<i>S</i> → ∞ 时总耗时趋近于 <i>N</i>/<i>B</i>」忽略了什么因素。（2 分）</p>
+      <p>（2）接（1），若每次发送存在固定启动开销 <i>α</i> = 1 ms，求使总耗时最小的正整数切包数 <code>S</code> 及对应的最小总耗时（ms）。（3 分）</p>
+      <p>（3）改用<strong>整包树形算法（每轮将活跃 rank 两两配对归约，再按相反顺序广播）</strong>在 <code>k = 8</code> 个 rank 上执行 <strong>Tree All-Reduce</strong>，每卡输入 <code>N = 10 MB</code>，<code>B = 10 GB/s</code>，<i>α</i> = 1 ms。求总轮数、总耗时（ms）以及<strong>全网总发送量</strong>（所有 rank 之和，MB）；并说明当 <code>N</code> 很小时，为何 Tree 或 Recursive Doubling 通常快于 Ring。（3 分）</p>
+    </div>
+    <textarea aria-label="第9题作答" placeholder="写出（1）（2）（3）的推导与结果"></textarea>
+    <details>
+      <summary>查看第 9 题解析</summary>
+      <h3>（1）54 ms；（2）<i>S</i> = 6，32 ms；（3）6 轮，12 ms，140 MB</h3>
+      <h4>① 链式切包 Broadcast（α = 0）</h4>
+      <p>整包传输时间 <i>N</i>/<i>B</i> = 180 MB / (10,000 MB/s) = 18 ms。<code>S = 1</code> 需 3 跳，共 <b>54 ms</b>。切为 <i>S</i> 包时首包走 <i>k</i>−1 跳、余下 <i>S</i>−1 包依次到达，共 <i>S</i> + <i>k</i> − 2 = <i>S</i> + 2 拍：</p>
+      <div class="eq"><i>T</i> = (<i>S</i> + <i>k</i> − 2) · <i>N</i> / (<i>SB</i>) = 18(<i>S</i> + 2) / <i>S</i> ms</div>
+      <p>忽略了每次发送的<strong>固定启动开销（header/latency overhead）<i>α</i></strong>。</p>
+      <h4>② 含启动开销的最优切包数</h4>
+      <div class="eq"><i>T</i>(<i>S</i>) = (<i>S</i> + 2)(1 + 18/<i>S</i>) = <i>S</i> + 20 + 36/<i>S</i> ms</div>
+      <p>由均值不等式（或求导），<i>S</i> = 36/<i>S</i> ⇒ <b><i>S</i> = 6</b>（每包 30 MB）取最小值：<i>T</i>(6) = 6 + 20 + 6 = <b>32 ms</b>。</p>
+      <p class="tip"><b>自检</b>：不切包 <i>T</i>(1) = 3×19 = 57 ms；<i>T</i>(5) = 7×4.6 = 32.2 ms；<i>T</i>(7) = 9×(25/7) ≈ 32.14 ms，确为最低点。</p>
+      <h4>③ 8 卡 Tree All-Reduce</h4>
+      <ul>
+        <li><b>总轮数</b>：Reduce 需 log<sub>2</sub> 8 = 3 轮，Broadcast 需 3 轮，共 <b>6 轮</b>。</li>
+        <li><b>总耗时</b>：每轮 <i>α</i> + <i>N</i>/<i>B</i> = 1 + 1 = 2 ms，共 6 × 2 = <b>12 ms</b>。</li>
+        <li><b>全网总发送量</b>：Reduce 发 <i>k</i> − 1 = 7 次整包，Broadcast 再发 7 次，共 2(<i>k</i> − 1)<i>N</i> = 2 × 7 × 10 = <b>140 MB</b>（不要写成 <i>k</i> × 6 × 10）。</li>
+        <li><b>小包原因</b>：<i>N</i> 很小时启动延迟主导。Ring 需 2(<i>k</i>−1) = 14 轮，Tree 仅 2 log<sub>2</sub> <i>k</i> = 6 轮，Recursive Doubling 仅 log<sub>2</sub> <i>k</i> = 3 轮，<i>O</i>(log <i>k</i>) 轮数远少于 <i>O</i>(<i>k</i>)。</li>
+      </ul>
+      <p class="mark"><b>给分</b>：（1）54 ms 0.5 分，公式 1 分，忽略 α 0.5 分；（2）列式 1 分，<i>S</i> = 6 1 分，32 ms 1 分；（3）轮数与耗时 1 分，140 MB 1 分，原因 1 分。来源：09 p.36–37、45–48。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第9题自评" min="0" max="8" step="0.5"> / 8</p>
+    </details>
+  </article>
+
+  <!-- Q10 -->
+  <article id="q10" class="scored">
+    <h2>10. MoE 推理 Roofline 与连续批处理（8 分）</h2>
+    <div class="stem">
+      <p>（1）<strong>MoE 专家 Roofline（4 分）</strong>：某 FP8（<code>1 B</code>/元素）推理卡算力上限为 <code>1024 TFLOP/s</code>，HBM 带宽上限为 <code>2 TB/s</code>。某 MoE 层单个专家 GEMM 形状为 <code>(M, K) × (K, N) → (M, N)</code>，其中 <code>M</code> 为该专家收到的 token 数，<code>K = 1024</code>，<code>N = 2048</code>；两个输入各从 HBM 读一次，输出写回一次。</p>
+      <ul>
+        <li>求硬件算术强度拐点 <code>r</code>（FLOP/B），以及使单专家 GEMM 达到或超过该拐点所需的最小整数 <code>M</code>。</li>
+        <li>若该 MoE 层共有 64 个专家、每轮每个请求产生一个 token，每个 token 激活 4 个专家且路由完全均衡，求使每个专家至少收到上述最小整数 <code>M</code> 个 token 所需的最小全局 decode batch size <code>B_total</code>；若单卡最多容纳 64 个并发请求（只按请求容量估算，不考虑专家部署和并行度限制），至少需要多少张卡？</li>
+      </ul>
+      <p>（2）<strong>Continuous Batching（4 分）</strong>：某推理引擎有 <strong>2 个</strong>活跃槽位，每轮迭代为每个活跃请求推进 1 步；若请求在第 <code>t</code> 轮结束，其槽位可从第 <code>t + 1</code> 轮起供新请求使用。每轮开始前按先来先服务接纳就绪请求（C 早于 D）：</p>
+      <div class="scroll"><table class="compact">
+        <thead><tr><th>请求</th><th>最早可进入轮次</th><th>需要总轮数</th></tr></thead>
+        <tbody>
+          <tr><th>A</th><td>1</td><td>2</td></tr>
+          <tr><th>B</th><td>1</td><td>4</td></tr>
+          <tr><th>C</th><td>2</td><td>1</td></tr>
+          <tr><th>D</th><td>3</td><td>3</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li>在 <strong>Static Batching</strong> 下，C、D 分别在第几轮开始？全部完成需几轮？</li>
+        <li>在 <strong>Continuous Batching</strong> 下，写出 A、B、C、D 各自的起止轮次（含首尾）及全部完成总轮数。</li>
+        <li>若不分离 prefill 与 decode（P/D 混布），新请求的长 prefill 插入正在 decode 的批次时，主要会恶化哪项用户侧指标？忽略工程细节时，它是否必然大幅降低 GPU 计算吞吐？</li>
+      </ul>
+    </div>
+    <div class="gridwrap">
+      <div class="grid batch" style="--n:7">
+        <b>槽位\轮</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b>
+        <b>Slot 1</b><input aria-label="CB S1 R1" maxlength="2"><input aria-label="CB S1 R2" maxlength="2"><input aria-label="CB S1 R3" maxlength="2"><input aria-label="CB S1 R4" maxlength="2"><input aria-label="CB S1 R5" maxlength="2"><input aria-label="CB S1 R6" maxlength="2"><input aria-label="CB S1 R7" maxlength="2">
+        <b>Slot 2</b><input aria-label="CB S2 R1" maxlength="2"><input aria-label="CB S2 R2" maxlength="2"><input aria-label="CB S2 R3" maxlength="2"><input aria-label="CB S2 R4" maxlength="2"><input aria-label="CB S2 R5" maxlength="2"><input aria-label="CB S2 R6" maxlength="2"><input aria-label="CB S2 R7" maxlength="2">
+      </div>
+    </div>
+    <textarea aria-label="第10题作答" placeholder="写出 Roofline 计算与 Static/Continuous Batching 答案"></textarea>
+    <details>
+      <summary>查看第 10 题解析</summary>
+      <h3><i>r</i> = 512 FLOP/B，<i>M</i> = 410，<i>B</i><sub>total</sub> = 6560，103 卡；Static 7 轮 / Continuous 6 轮</h3>
+      <h4>① MoE Roofline 反推</h4>
+      <div class="eq">
+        <i>r</i> = 1024 TFLOP/s ÷ 2 TB/s = <b>512 FLOP/B</b><br>
+        2<i>MNK</i> / (<i>MK</i> + <i>NK</i> + <i>MN</i>) = 4096<i>M</i> / (3<i>M</i> + 2048) ≥ 512<br>
+        两边同除 512：8<i>M</i> ≥ 3<i>M</i> + 2048 ⇒ 5<i>M</i> ≥ 2048 ⇒ <i>M</i> ≥ 409.6 ⇒ <b><i>M</i> = 410</b><br>
+        <i>B</i><sub>total</sub> = 410 × (64 / 4) = <b>6560</b>，&nbsp;&nbsp;最少卡数 = ⌈6560 / 64⌉ = ⌈102.5⌉ = <b>103 张卡</b>
+      </div>
+      <p class="tip"><b>自检</b>：分子分母先约去 <i>K</i> = 1024 再解最省力。<i>M</i> = 409 时算术强度约 511.53 &lt; 512，必须向上取整。</p>
+      <h4>② Static vs Continuous Batching</h4>
+      <p><b>Static</b>：第 1 批 A（1–2）、B（1–4），第 4 轮末结束；第 2 批 C（5）、D（5–7）。C、D 均在第 <b>5</b> 轮开始，总计 <b>7</b> 轮（空槽 4 格）。</p>
+      <p><b>Continuous</b>：<b>A：1–2</b>、<b>B：1–4</b>、<b>C：3–3（第 3 轮）</b>、<b>D：4–6</b>，总计 <b>6</b> 轮（空槽降至 2 格）。</p>
+      <div class="scroll"><table class="compact">
+        <thead><tr><th>Continuous</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
+        <tbody>
+          <tr><th>Slot 1</th><td class="A">A</td><td class="A">A</td><td class="C">C</td><td class="D">D</td><td class="D">D</td><td class="D">D</td></tr>
+          <tr><th>Slot 2</th><td class="Bv">B</td><td class="Bv">B</td><td class="Bv">B</td><td class="Bv">B</td><td class="idle">·</td><td class="idle">·</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>P/D 混布</b>：主要恶化在途 decode 请求的 <b>TPOT</b>（输出间隔卡顿/抖动，亦可能拖慢 TTFT）。忽略 CUDA Graph 等工程细节时，<b>不一定/不会</b>大幅降低 GPU 计算吞吐，因为 prefill 增加了计算量，反而有助提高算力利用率。</p>
+      <p class="mark"><b>给分</b>：（1）<i>r</i>、<i>M</i>、<i>B</i><sub>total</sub>、卡数各 1 分；（2）Static 1 分，Continuous 起止与总轮数 2 分，P/D 混布两问 1 分。来源：12 p.12–15、25–28。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第10题自评" min="0" max="8" step="0.5"> / 8</p>
+    </details>
+  </article>
+
+  <!-- Q11 -->
+  <article id="q11" class="scored">
+    <h2>11. 1F1B 流水线调度与前反向比例（10 分）</h2>
+    <div class="stem">
+      <p><code>p = 3</code> 个均衡阶段 <code>S0、S1、S2</code>，<code>m = 5</code> 个微批（1–5）。先设每次 <code>F</code> 与 <code>B</code> 各占 1 格，忽略通信与优化器时间，每阶段每格至多执行一项任务。<code>F</code> 按 <code>S0 → S1 → S2</code> 传递，<code>B</code> 反向传递；同一微批的后继任务最早在下一格开始。</p>
+      <p>（1）按课程标准 <strong>1F1B</strong> 调度（各阶段先完成标准 1F1B 预热，随后稳态严格按 <code>1B, 1F</code> 交替，最后排空剩余 <code>B</code>；微批按 1–5 依次进入；<strong>不要画 GPipe</strong>）在下表排出最早完成的排布，标注 <code>F1–F5</code>、<code>B1–B5</code>。表共 16 列，多余列留空。（4 分）</p>
+    </div>
+    <div class="gridwrap">
+      <div class="grid" style="--n:16">
+        <b>阶段</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b>10</b><b>11</b><b>12</b><b>13</b><b>14</b><b>15</b><b>16</b>
+        <b>S0</b><input aria-label="S0-1" maxlength="2"><input aria-label="S0-2" maxlength="2"><input aria-label="S0-3" maxlength="2"><input aria-label="S0-4" maxlength="2"><input aria-label="S0-5" maxlength="2"><input aria-label="S0-6" maxlength="2"><input aria-label="S0-7" maxlength="2"><input aria-label="S0-8" maxlength="2"><input aria-label="S0-9" maxlength="2"><input aria-label="S0-10" maxlength="2"><input aria-label="S0-11" maxlength="2"><input aria-label="S0-12" maxlength="2"><input aria-label="S0-13" maxlength="2"><input aria-label="S0-14" maxlength="2"><input aria-label="S0-15" maxlength="2"><input aria-label="S0-16" maxlength="2">
+        <b>S1</b><input aria-label="S1-1" maxlength="2"><input aria-label="S1-2" maxlength="2"><input aria-label="S1-3" maxlength="2"><input aria-label="S1-4" maxlength="2"><input aria-label="S1-5" maxlength="2"><input aria-label="S1-6" maxlength="2"><input aria-label="S1-7" maxlength="2"><input aria-label="S1-8" maxlength="2"><input aria-label="S1-9" maxlength="2"><input aria-label="S1-10" maxlength="2"><input aria-label="S1-11" maxlength="2"><input aria-label="S1-12" maxlength="2"><input aria-label="S1-13" maxlength="2"><input aria-label="S1-14" maxlength="2"><input aria-label="S1-15" maxlength="2"><input aria-label="S1-16" maxlength="2">
+        <b>S2</b><input aria-label="S2-1" maxlength="2"><input aria-label="S2-2" maxlength="2"><input aria-label="S2-3" maxlength="2"><input aria-label="S2-4" maxlength="2"><input aria-label="S2-5" maxlength="2"><input aria-label="S2-6" maxlength="2"><input aria-label="S2-7" maxlength="2"><input aria-label="S2-8" maxlength="2"><input aria-label="S2-9" maxlength="2"><input aria-label="S2-10" maxlength="2"><input aria-label="S2-11" maxlength="2"><input aria-label="S2-12" maxlength="2"><input aria-label="S2-13" maxlength="2"><input aria-label="S2-14" maxlength="2"><input aria-label="S2-15" maxlength="2"><input aria-label="S2-16" maxlength="2">
+      </div>
+    </div>
+    <div class="stem">
+      <p>（2）写出总时长（格），并先写定义式再求每阶段的 <strong>bubble overhead</strong> 与 <strong>idle fraction</strong>（化为最简分数）。（2 分）</p>
+      <p>（3）按「完成一次 <code>F</code> 存入 1 份激活、完成对应 <code>B</code> 释放 1 份」的简化模型，写出上述 <strong>1F1B</strong> 中 <code>S0、S1、S2</code> 各自的峰值激活份数，并与同参数（<code>p = 3, m = 5</code>）<strong>GPipe</strong> 对比。（2 分）</p>
+      <p>（4）保持 <code>p = 3, m = 5</code> 不变，将耗时改为 <code>F = 1, B = 2</code>（即 <i>t<sub>f</sub></i> : <i>t<sub>b</sub></i> = 1 : 2）：① 标准 1F1B 是否还能继续使用？② 在均衡、忽略通信的理想模型下，其 <strong>bubble overhead</strong> 与 <strong>idle fraction</strong> 是否会变化？用代数推导或简图说明理由。（2 分）</p>
+    </div>
+    <textarea aria-label="第11题作答" placeholder="写出（2）（3）（4）的定义、数值与理由"></textarea>
+    <details>
+      <summary>查看第 11 题解析</summary>
+      <h3>14 格；overhead = 2/5，idle fraction = 2/7；峰值 3 / 2 / 1；F:B = 1:2 仍可用且比例不变</h3>
+      <h4>① 标准 1F1B 排布（<i>F</i> = 1, <i>B</i> = 1）</h4>
+      <p>阶段 <i>S<sub>i</sub></i>（<i>i</i> = 0, 1, 2）预热 <i>p</i> − <i>i</i> 个前向（3、2、1 个），随后按 <code>1B, 1F</code> 交替，最后排空剩余 <code>B</code>。第 15–16 列留空。</p>
+      <div class="scroll"><table class="plan">
+        <thead><tr><th>阶段</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th></tr></thead>
+        <tbody>
+          <tr><th>S0</th><td class="F">F1</td><td class="F">F2</td><td class="F">F3</td><td class="idle">·</td><td class="idle">·</td><td class="B">B1</td><td class="F">F4</td><td class="B">B2</td><td class="F">F5</td><td class="B">B3</td><td class="idle">·</td><td class="B">B4</td><td class="idle">·</td><td class="B">B5</td><td class="idle">·</td><td class="idle">·</td></tr>
+          <tr><th>S1</th><td class="idle">·</td><td class="F">F1</td><td class="F">F2</td><td class="idle">·</td><td class="B">B1</td><td class="F">F3</td><td class="B">B2</td><td class="F">F4</td><td class="B">B3</td><td class="F">F5</td><td class="B">B4</td><td class="idle">·</td><td class="B">B5</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td></tr>
+          <tr><th>S2</th><td class="idle">·</td><td class="idle">·</td><td class="F">F1</td><td class="B">B1</td><td class="F">F2</td><td class="B">B2</td><td class="F">F3</td><td class="B">B3</td><td class="F">F4</td><td class="B">B4</td><td class="F">F5</td><td class="B">B5</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td></tr>
+        </tbody>
+      </table></div>
+      <h4>② 两个必背定义</h4>
+      <div class="eq">
+        每阶段工作 <i>T</i><sub>compute</sub> = 10，空闲 <i>T</i><sub>bubble</sub> = 4，总长 <i>T</i><sub>step</sub> = <b>14</b><br>
+        <b>bubble overhead</b> = <i>T</i><sub>bubble</sub> / <i>T</i><sub>compute</sub> = 4/10 = <b>2/5</b>（= (<i>p</i>−1)/<i>m</i>）<br>
+        <b>idle fraction</b> = <i>T</i><sub>bubble</sub> / <i>T</i><sub>step</sub> = 4/14 = <b>2/7</b>（= (<i>p</i>−1)/(<i>m</i>+<i>p</i>−1)）
+      </div>
+      <h4>③ 峰值激活对比</h4>
+      <div class="scroll"><table class="compact">
+        <thead><tr><th>调度</th><th>S0</th><th>S1</th><th>S2</th></tr></thead>
+        <tbody>
+          <tr><th>1F1B</th><td><b>3</b></td><td><b>2</b></td><td><b>1</b></td></tr>
+          <tr><th>GPipe</th><td><b>5</b></td><td><b>5</b></td><td><b>5</b></td></tr>
+        </tbody>
+      </table></div>
+      <h4>④ 当 <i>F</i> = 1, <i>B</i> = 2 时（对照图 · 共 21 格）</h4>
+      <p><b>① 仍可使用</b>：不要求 <code>B</code> 与相邻 stage 的 <code>F</code> 逐格对齐，稳态按 <code>F + B</code> 周期交替即可。<b>② 两个比例均不变</b>：<i>T</i><sub>compute</sub> = <i>m</i>(<i>t<sub>f</sub></i>+<i>t<sub>b</sub></i>) = 15，<i>T</i><sub>bubble</sub> = (<i>p</i>−1)(<i>t<sub>f</sub></i>+<i>t<sub>b</sub></i>) = 6，<i>T</i><sub>step</sub> = (<i>m</i>+<i>p</i>−1)(<i>t<sub>f</sub></i>+<i>t<sub>b</sub></i>) = 21，相除后 (<i>t<sub>f</sub></i>+<i>t<sub>b</sub></i>) 约去，仍为 <b>2/5</b> 与 <b>2/7</b>（峰值激活仍为 3 / 2 / 1）。</p>
+      <div class="scroll"><table class="plan wide">
+        <thead><tr><th>阶段</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th></tr></thead>
+        <tbody>
+          <tr><th>S0</th><td class="F">F1</td><td class="F">F2</td><td class="F">F3</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td><td class="B" colspan="2">B1</td><td class="F">F4</td><td class="B" colspan="2">B2</td><td class="F">F5</td><td class="B" colspan="2">B3</td><td class="idle">·</td><td class="B" colspan="2">B4</td><td class="idle">·</td><td class="B" colspan="2">B5</td></tr>
+          <tr><th>S1</th><td class="idle">·</td><td class="F">F1</td><td class="F">F2</td><td class="idle">·</td><td class="idle">·</td><td class="B" colspan="2">B1</td><td class="F">F3</td><td class="B" colspan="2">B2</td><td class="F">F4</td><td class="B" colspan="2">B3</td><td class="F">F5</td><td class="B" colspan="2">B4</td><td class="idle">·</td><td class="B" colspan="2">B5</td><td class="idle">·</td><td class="idle">·</td></tr>
+          <tr><th>S2</th><td class="idle">·</td><td class="idle">·</td><td class="F">F1</td><td class="B" colspan="2">B1</td><td class="F">F2</td><td class="B" colspan="2">B2</td><td class="F">F3</td><td class="B" colspan="2">B3</td><td class="F">F4</td><td class="B" colspan="2">B4</td><td class="F">F5</td><td class="B" colspan="2">B5</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td><td class="idle">·</td></tr>
+        </tbody>
+      </table></div>
+      <p class="tip"><b>易错点</b>：<code>S0</code> 第 4 格不要提前发 <code>F4</code>，否则 <code>S0</code> 在途激活会涨到 4 份，偏离标准 1F1B 预热上限 <i>p</i> − 0 = 3。</p>
+      <p class="mark"><b>给分</b>：（1）每行 1 分，第 15–16 列留空且无抢跑/非 GPipe 1 分；（2）时长与定义式 1 分，两最简分数 1 分；（3）1F1B 与 GPipe 各 1 分；（4）可用性 1 分，不变及推导 1 分。来源：10 p.99、102–105。</p>
+      <p class="scoreline">本题自评 <input type="number" aria-label="第11题自评" min="0" max="10" step="0.5"> / 10</p>
+    </details>
+  </article>
+
+  <aside class="summary">
+    <p id="total" aria-live="polite">已评 0 / 11 题 · 得分 0 / 50</p>
+    <button class="toggle" type="button">展开全部解析</button>
+  </aside>
+
+  <section id="bonus" class="bonus" aria-label="延伸自测">
+    <h2>延伸自测（不计入 50 分 · 考前 5 分钟口答）</h2>
+    <p class="bnote">以下三道口答题独立练习，不计入卷面总分。</p>
+
+    <div class="bitem">
+      <p><b>1. KV Cache 推导与多 consumer 融合</b>：写出单步因果注意力 <i>o<sub>t</sub></i> 公式，说明为何可缓存历史 <i>K, V</i> 而无需缓存历史 <i>Q</i>；若算子 <code>P</code> 的输出同时被 <code>C1</code>、<code>C2</code> 读取，若不允许重算且两个独立 kernel 只能通过 HBM 交换中间结果，能否只融合 <code>P + C1</code> 且不写回 <code>P</code> 的输出到 HBM？给出三种合法方案。</p>
+      <details>
+        <summary>查看要点</summary>
+        <p><i>o<sub>t</sub></i> = Σ<sub><i>j</i>≤<i>t</i></sub> [exp(<i>q<sub>t</sub>k<sub>j</sub></i><sup>⊤</sup>/√<i>d<sub>k</sub></i>) / Σ<sub>ℓ≤<i>t</i></sub> exp(<i>q<sub>t</sub>k<sub>ℓ</sub></i><sup>⊤</sup>/√<i>d<sub>k</sub></i>)] <i>v<sub>j</sub></i>。算 <i>o<sub>t</sub></i> 仅需新 <i>q<sub>t</sub></i> 与所有可见位置（含当前位置）的 <i>k<sub>j</sub>, v<sub>j</sub></i>（旧键值可复用），不含旧 <i>q</i><sub>1..<i>t</i>−1</sub>。</p>
+        <p><b>不能</b>只融 <code>P + C1</code> 并丢弃结果（<code>C2</code> 读不到 HBM 输入）。三种合法方案：① 都不融；② <code>P + C1 + C2</code> 全融；③ 融 <code>P + C1</code> 但仍将 <code>P</code> 输出额外写回 HBM。</p>
+      </details>
+    </div>
+
+    <div class="bitem">
+      <p><b>2. EP vs TP 与 AF 分离</b>：比较 <i>p</i>-way TP 全网发送量 2(<i>p</i>−1)<i>THb</i> 与 EP（每 token 选 <i>k</i> 个专家、远端比例 <i>f</i>）的 2<i>fkTHb</i>。写出 EP 严格更省的条件；均衡路由（<i>f</i> = (<i>p</i>−1)/<i>p</i>）下分别比较 <code>p = 8, k = 4</code> 与 <code>p = 4, k = 4</code>。简述 AF 分离时增加在途微批数量如何减少空转，以及可能的延迟代价。</p>
+      <details>
+        <summary>查看要点</summary>
+        <p>条件为 <b><i>fk</i> &lt; <i>p</i> − 1</b>；均衡时化简为 <b><i>k</i> &lt; <i>p</i></b>。<code>p = 8, k = 4</code> 时 3.5 &lt; 7（EP 仅 TP 一半）；<code>p = 4, k = 4</code> 时 3 = 3（打平）。</p>
+        <p>AF 分离时，一个微批从 Attention 送往 Expert 再返回，期间可让另一个微批利用空闲单元。增加在途微批数与增大每个微批的样本数是两种不同操作。排队变长时，单请求的 TPOT 可能上升。见课件 12 第 33 页。</p>
+      </details>
+    </div>
+
+    <div class="bitem">
+      <p><b>3. Ascend 三段流水线</b>：4 块数据依次经过 <code>CopyIn = 6 ms</code>、<code>Compute = 10 ms</code>、<code>CopyOut = 4 ms</code>。三个硬件通路独立，输入和输出各有两个缓冲区，计算结束即释放该块的输入缓冲区，求第 1 块与第 4 块的完成时刻，以及相对串行的加速比。</p>
+      <details>
+        <summary>查看要点</summary>
+        <p>瓶颈段为 <code>Compute = 10 ms</code>。第 1 块完成于 6 + 10 + 4 = <b>20 ms</b>；双缓冲下第 3 块 <code>CopyIn</code> 在 16 ms（第 1 块 <code>Compute</code> 结束）开始，<code>[16, 22)</code> 仍早于 <code>Compute</code> 需求（26 ms），第 4 块完成于 20 + 3×10 = <b>50 ms</b>。串行 80 ms，加速比 80/50 = <b>8/5</b>（1.6 倍）。（05 p.17–19 · 11-05 00:05:38）</p>
+      </details>
+    </div>
+  </section>
+</main>
+<script>
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const minutes=$('#minutes');
+let left=Number(minutes.value)*60000,until=0;
+minutes.onchange=()=>{if(!until){left=Number(minutes.value)*60000;tick()}};
+tick();
+function tick(){
+  if(until){
+    left=Math.max(0,until-Date.now());
+    if(!left){until=0;$('#start').textContent='时间到';$('#start').disabled=true;}
+  }
+  const n=Math.ceil(left/1000);
+  $('#clock').textContent=[Math.floor(n/60),n%60].map(x=>String(x).padStart(2,'0')).join(':');
+}
+$('#start').onclick=()=>{
+  if(until){tick();until=0;if(left)$('#start').textContent='继续';}
+  else{minutes.disabled=true;until=Date.now()+left;$('#start').textContent='暂停';}
+};
+setInterval(tick,250);
+const solutions=$$('main details'), toggles=$$('.toggle');
+function sync(){
+  const open=solutions.every(d=>d.open);
+  toggles.forEach(b=>b.textContent=open?'收起全部解析':'展开全部解析');
+}
+solutions.forEach(d=>d.addEventListener('toggle',sync));
+toggles.forEach(b=>b.onclick=()=>{
+  const show=solutions.some(d=>!d.open);
+  solutions.forEach(d=>d.open=show);
+  sync();
+});
+document.oninput=()=>{
+  const a=$$('article.scored input[type=number]').filter(e=>e.value!==''&&e.validity.valid);
+  const sum=a.reduce((s,e)=>s+Number(e.value),0);
+  $('#total').textContent='已评 '+a.length+' / 11 题 · 得分 '+sum+' / 50';
+};
+</script>
+</body>
+</html>
