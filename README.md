@@ -19,7 +19,7 @@
 | 信息科学理论 | [期末考试](courses/information-theory/#期末考试) · 闭卷笔试，401、201 教室 | 2027 年 1 月 6 日（周三）13:30–15:30 |
 | 人工智能系统（MLSys） | [第一次作业（CSA）](courses/ai-systems/assignments/01-csa/)提交截止 | 2026 年 11 月 15 日（周日）23:59:59（已截止） |
 | 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（北京时间） |
-| 人工智能系统（MLSys） | [随堂闭卷小测](courses/ai-systems/#课堂小测) · [自拟复习题（HTML）](courses/ai-systems/quizzes/2026-12-17-practice.html) | 2026 年 12 月 17 日（周四） |
+| 人工智能系统（MLSys） | [第二次课堂小测](courses/ai-systems/quizzes/2026-12-17-classroom-quiz.md) · 自拟模拟卷 [A](courses/ai-systems/quizzes/2026-12-17-practice.html) / [B](courses/ai-systems/quizzes/2026-12-17-practice-b.html) | 2026 年 12 月 17 日（周四，已举行） |
 | 高级机器学习及深度学习应用 | 期末考试 | 暂定第 18 周周一（2027 年 1 月 11 日）18:30–20:30 |
 | 数值计算 | [第五章至第七章作业](courses/numerical-calculation/assignments/chapters-5-7/)提交截止 | 2026 年 12 月 4 日 24:00（12 月 5 日 00:00，已截止） |
 | 数值计算 | 期末考试 | 预计在考试周举行，较可能安排在第 17 周，时长约 2 小时。具体日期和时段待定。 |
