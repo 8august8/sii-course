@@ -2,9 +2,13 @@
 
 2026 年秋季学期
 
-- [课件](slides/) · 课程概述（01）、信息度量（02a–02c）、信息论选讲之一（03a–03b）、信息论选讲之二（04）、[率失真理论（05）](slides/Lect.05-率失真理论.pdf)、最小描述长度（[06a](slides/Lect.06a-MDL.pdf)、[06b](slides/Lect.06b-MDL.pdf)）、[Fisher 信息（07）](slides/Lect.07-Fisher-Information.pdf)、[信号处理之一（08）](slides/Lect.08-信号处理之一.pdf)、[信号处理之二（09）](slides/Lect.09-信号处理之二.pdf)、[卡尔曼滤波（10）](slides/Lect.10-卡尔曼滤波.pdf)
-- [课堂小测](quizzes.md) · Quiz 01 按回忆记录，Quiz 02–06 据课堂投影照片转录，Quiz 07–08 按题面文本收录，Quiz 09–11 据课堂投影照片转录。
+- [课件](slides/) · 课程概述（01）、信息度量（02a–02c）、信息论选讲之一（03a–03b）、信息论选讲之二（04）、[率失真理论（05）](slides/Lect.05-率失真理论.pdf)、最小描述长度（[06a](slides/Lect.06a-MDL.pdf)、[06b](slides/Lect.06b-MDL.pdf)）、[Fisher 信息（07）](slides/Lect.07-Fisher-Information.pdf)、[信号处理之一（08）](slides/Lect.08-信号处理之一.pdf)、[信号处理之二（09）](slides/Lect.09-信号处理之二.pdf)、[卡尔曼滤波（10）](slides/Lect.10-卡尔曼滤波.pdf)、[量子信息学（11）](slides/Lect.11-量子信息学.pdf)
+- [课堂小测](quizzes.md) · Quiz 01 按回忆记录，Quiz 02–06 据课堂投影照片转录，Quiz 07–08 按题面文本收录，Quiz 09–12 据课堂投影照片转录。
 - 第 08 讲课后参考：[傅里叶变换演示（BrainStation）](https://www.youtube.com/watch?v=PcYFnVBS_bg)。
+
+## 期末考试
+
+2027 年 1 月 6 日（周三）13:30–15:30，401、201 教室，闭卷笔试。
 
 ## 参考书目
 
@@ -29,3 +33,4 @@
 | Quiz 09 | 傅里叶变换的时移定理、矩形窗频谱 | [Lecture 08](slides/Lect.08-信号处理之一.pdf) · PDF 第 27 页（变换定义）、第 31 页（方波频谱）、第 35 页（时移定理） | — |
 | [Quiz 10](quizzes.md#quiz-10) | 离散信号的周期、奈奎斯特频率 | [Lecture 09](slides/Lect.09-信号处理之二.pdf) · PDF 第 13–15 页（离散周期信号）、第 39 页（奈奎斯特频率）。小测投影页脚 74 | — |
 | [Quiz 11](quizzes.md#quiz-11) | 线性无偏估计、卡尔曼滤波的预测与更新 | [Lecture 10](slides/Lect.10-卡尔曼滤波.pdf) · PDF 第 22–30 页（最小方差线性无偏估计）、第 56–59 页（预测与更新）。小测投影页脚 73，课件 PDF 共 72 页 | — |
+| [Quiz 12](quizzes.md#quiz-12) | 量子近似优化算法（QAOA）、量子精密测量 | [Lecture 11](slides/Lect.11-量子信息学.pdf) · PDF 第 33–40 页（路线优化）、第 56、59、63–65、69–70 页（量子精密测量与脑磁图），题面见第 73 页 | — |

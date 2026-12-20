@@ -4,7 +4,7 @@
 
 | 课程 | 资料 |
 | --- | --- |
-| [信息科学理论](courses/information-theory/) | 课件、教材、小测题目、阅读对照 |
+| [信息科学理论](courses/information-theory/) | 课件、教材、课堂小测、阅读对照 |
 | [人工智能系统](courses/ai-systems/) | 课件（00–12）、课堂小测及解答、两次作业与原始材料 |
 | 高级机器学习及深度学习应用 | 待收录 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案 |
@@ -16,6 +16,7 @@
 
 | 课程 | 事项 | 时间 |
 | --- | --- | --- |
+| 信息科学理论 | [期末考试](courses/information-theory/#期末考试) · 闭卷笔试，401、201 教室 | 2027 年 1 月 6 日（周三）13:30–15:30 |
 | 人工智能系统（MLSys） | [第一次作业（CSA）](courses/ai-systems/assignments/01-csa/)提交截止 | 2026 年 11 月 15 日（周日）23:59:59（已截止） |
 | 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（北京时间） |
 | 人工智能系统（MLSys） | [随堂闭卷小测](courses/ai-systems/#课堂小测) · [自拟复习题（HTML）](courses/ai-systems/quizzes/2026-12-17-practice.html) | 2026 年 12 月 17 日（周四） |
