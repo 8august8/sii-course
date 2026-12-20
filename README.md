@@ -6,7 +6,7 @@
 | --- | --- |
 | [信息科学理论](courses/information-theory/) | 课件、教材、课堂小测、阅读对照 |
 | [人工智能系统](courses/ai-systems/) | 课件（00–12）、课堂小测及解答、两次作业与原始材料 |
-| 高级机器学习及深度学习应用 | 待收录 |
+| [高级机器学习及深度学习应用](courses/advanced-machine-learning/) | 课件（11 月 11 日至 12 月 16 日，共 12 份） |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录 |
 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | 课程网站、组队、评测与复现要求 |
@@ -22,7 +22,7 @@
 | 1 月 6 日（周三） | 13:30–15:30 | [信息科学理论](courses/information-theory/#期末考试) | 401、201 | 闭卷笔试 |
 | 1 月 7 日（周四） | 09:30–11:30 | [人工智能系统](courses/ai-systems/#期末考试) | 401 | 闭卷 |
 | 1 月 8 日（周五） | 15:00–17:00 | [数值计算](courses/numerical-calculation/#期末考试) | 401 | 闭卷笔试 |
-| 1 月 11 日（周一） | 18:30–20:30（课堂暂定） | 高级机器学习及深度学习应用 | 待通知 | 待通知 |
+| 1 月 11 日（周一） | 18:30–20:30（课堂暂定） | [高级机器学习及深度学习应用](courses/advanced-machine-learning/#期末考试) | 待通知 | 待通知 |
 | 1 月 12 日（周二） | 09:30–11:30 | [偏微分方程数值解](courses/pde-numerical-methods/#考核) | 401 | 闭卷笔试 |
 
 ## 作业与小测
