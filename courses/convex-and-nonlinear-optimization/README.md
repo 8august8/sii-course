@@ -2,7 +2,11 @@
 
 2026 年秋季学期 · 周二 09:30–12:00（北京时间）
 
-[课程网站](https://sii-speedrun-course.maskyuanzh.com/) · [评测规则](https://sii-speedrun-course.maskyuanzh.com/rules.html)
+[课程网站](https://sii-speedrun-course.maskyuanzh.com/) · [评测规则](https://sii-speedrun-course.maskyuanzh.com/index.html#rules)
+
+## 期末考试
+
+第 17 周，2027 年 1 月 5 日（周二）08:55–11:30，401 教室。半开卷，可携带 A4 手写笔记。考场座次表、考试纪律及考前须知将另行通知。
 
 ## 组队与评测
 
