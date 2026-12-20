@@ -12,16 +12,25 @@
 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | 课程网站、组队、评测与复现要求 |
 | [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、首课手写讲义、考核要求 |
 
-## 课程安排
+## 期末考试
+
+2027 年 1 月 · 北京时间
+
+| 日期 | 时间 | 课程 | 教室 | 考试形式 |
+| --- | --- | --- | --- | --- |
+| 1 月 5 日（周二） | 08:55–11:30 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/#期末考试) | 401 | 半开卷，可带 A4 手写笔记 |
+| 1 月 6 日（周三） | 13:30–15:30 | [信息科学理论](courses/information-theory/#期末考试) | 401、201 | 闭卷笔试 |
+| 1 月 7 日（周四） | 09:30–11:30 | [人工智能系统](courses/ai-systems/#期末考试) | 401 | 闭卷 |
+| 1 月 8 日（周五） | 15:00–17:00 | [数值计算](courses/numerical-calculation/#期末考试) | 401 | 闭卷笔试 |
+| 1 月 11 日（周一） | 18:30–20:30（课堂暂定） | 高级机器学习及深度学习应用 | 待通知 | 待通知 |
+| 1 月 12 日（周二） | 09:30–11:30 | [偏微分方程数值解](courses/pde-numerical-methods/#考核) | 401 | 闭卷笔试 |
+
+## 作业与小测
 
 | 课程 | 事项 | 时间 |
 | --- | --- | --- |
-| 信息科学理论 | [期末考试](courses/information-theory/#期末考试) · 闭卷笔试，401、201 教室 | 2027 年 1 月 6 日（周三）13:30–15:30 |
 | 人工智能系统（MLSys） | [第一次作业（CSA）](courses/ai-systems/assignments/01-csa/)提交截止 | 2026 年 11 月 15 日（周日）23:59:59（已截止） |
 | 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（北京时间） |
 | 人工智能系统（MLSys） | [第二次课堂小测](courses/ai-systems/quizzes/2026-12-17-classroom-quiz.md) · 自拟模拟卷 [A](courses/ai-systems/quizzes/2026-12-17-practice.html) / [B](courses/ai-systems/quizzes/2026-12-17-practice-b.html) | 2026 年 12 月 17 日（周四，已举行） |
-| 高级机器学习及深度学习应用 | 期末考试 | 暂定第 18 周周一（2027 年 1 月 11 日）18:30–20:30 |
 | 数值计算 | [第五章至第七章作业](courses/numerical-calculation/assignments/chapters-5-7/)提交截止 | 2026 年 12 月 4 日 24:00（12 月 5 日 00:00，已截止） |
-| 数值计算 | 期末考试 | 预计在考试周举行，较可能安排在第 17 周，时长约 2 小时。具体日期和时段待定。 |
-| 凸优化与非线性优化 | [期末考试](courses/convex-and-nonlinear-optimization/#期末考试) · 401 教室，半开卷，可带 A4 手写笔记 | 2027 年 1 月 5 日（周二）08:55–11:30 |
 | 偏微分方程数值解 | [项目作业提交](courses/pde-numerical-methods/#考核) | 2027 年 1 月 7 日前 |
