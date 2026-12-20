@@ -10,7 +10,7 @@
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录 |
 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | 课程网站、组队、评测与复现要求 |
-| [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、首课手写讲义、考核要求 |
+| [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、首课手写讲义、项目作业与考核要求 |
 
 ## 期末考试
 
@@ -33,4 +33,4 @@
 | 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（北京时间） |
 | 人工智能系统（MLSys） | [第二次课堂小测](courses/ai-systems/quizzes/2026-12-17-classroom-quiz.md) · 自拟模拟卷 [A](courses/ai-systems/quizzes/2026-12-17-practice.html) / [B](courses/ai-systems/quizzes/2026-12-17-practice-b.html) | 2026 年 12 月 17 日（周四，已举行） |
 | 数值计算 | [第五章至第七章作业](courses/numerical-calculation/assignments/chapters-5-7/)提交截止 | 2026 年 12 月 4 日 24:00（12 月 5 日 00:00，已截止） |
-| 偏微分方程数值解 | [项目作业提交](courses/pde-numerical-methods/#考核) | 2027 年 1 月 7 日前 |
+| 偏微分方程数值解 | [项目作业要求与提交](courses/pde-numerical-methods/#项目作业) | 2027 年 1 月 7 日前 |
