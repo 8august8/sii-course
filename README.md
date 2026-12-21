@@ -10,7 +10,7 @@
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录 |
 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | 课程网站、组队、评测与复现要求 |
-| [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、首课手写讲义、项目作业与考核要求 |
+| [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、手写讲义、课件、示例代码、项目作业与考核要求 |
 
 ## 课堂回放
 
