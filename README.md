@@ -27,7 +27,7 @@
 | 1 月 6 日（周三） | 13:30–15:30 | [信息科学理论](courses/information-theory/#期末考试) | 401、201 | 闭卷笔试 |
 | 1 月 7 日（周四） | 09:30–11:30 | [人工智能系统](courses/ai-systems/#期末考试) | 401 | 闭卷 |
 | 1 月 8 日（周五） | 15:00–17:00 | [数值计算](courses/numerical-calculation/#期末考试) | 401 | 闭卷笔试 |
-| 1 月 11 日（周一） | 18:30–20:30（课堂暂定） | [高级机器学习及深度学习应用](courses/advanced-machine-learning/#期末考试) | 待通知 | 待通知 |
+| 1 月 11 日（周一） | 18:30–20:30 | [高级机器学习及深度学习应用](courses/advanced-machine-learning/#期末考试) | 401 | 闭卷 |
 | 1 月 12 日（周二） | 09:30–11:30 | [偏微分方程数值解](courses/pde-numerical-methods/#考核) | 401 | 闭卷笔试 |
 
 ## 作业与小测
