@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书录课转妙记"
+  short_description: "按课次整理飞书录课，去重合并、补转妙记并核验个人课程索引"
+  default_prompt: "使用 $feishu-course-minutes 检查本学期课程录课，列出新增和缺失的妙记。"

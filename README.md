@@ -12,6 +12,11 @@
 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | 课程网站、组队、评测与复现要求 |
 | [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、首课手写讲义、项目作业与考核要求 |
 
+## 课堂回放
+
+- [课堂回放索引](https://sii-czxy.feishu.cn/docx/D6lfd5KMaobFXAxzboKcKleUnsh) · 6 门课程，共 51 条回放。请使用学院飞书账号查看。
+- [飞书录课转妙记](skills/) · 按日期合并分段录像，补齐个人妙记并生成课程索引。
+
 ## 期末考试
 
 2027 年 1 月 · 北京时间
