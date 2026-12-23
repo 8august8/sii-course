@@ -4,6 +4,9 @@
 
 [课程网站](https://sii-speedrun-course.maskyuanzh.com/) · [评测规则](https://sii-speedrun-course.maskyuanzh.com/index.html#rules)
 
+- [逐讲复习要点](review-notes.md) · 按已上 3 讲汇总课堂核心内容。
+- [不考与弱要求索引](exam-scope.md) · 2 条明确不考、6 条弱表述，附老师给出的考试口径。
+
 ## 期末考试
 
 第 17 周，2027 年 1 月 5 日（周二）08:55–11:30，401 教室。半开卷，可携带 A4 手写笔记。考场座次表、考试纪律及考前须知将另行通知。

@@ -2,6 +2,9 @@
 
 2026 年秋季学期 · MLsys / System4AI
 
+- [逐讲复习要点](review-notes.md) · 按 13 讲汇总课堂核心内容。
+- [不考与考试口径](exam-scope.md) · 5 条明确不考、11 条弱表述，附老师课堂点名过的高频考点。
+
 ## 课件
 
 [课程主页](https://syfeng.net/pages/teaching.html)
