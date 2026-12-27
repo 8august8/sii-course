@@ -90,3 +90,19 @@
 - 三大变体：BERT（Encoder-only + 掩码语言模型 MLM）、GPT 类 Decoder-only（因果掩码、自回归预测下一个词、推理用 KV Cache）、T5 等 Encoder-Decoder。
 - ViT：把图像切成 patch 当 token、线性投影 + 位置编码 + 可学习 class token，把 CV 问题变成序列问题。
 - MoE（混合专家）：稀疏激活（只激活 top-k 专家）、门控路由、负载均衡；以及课程期末安排（总成绩 100：平时 20% + 期末 80%）。
+
+## 第 12 讲 · 计算最优传输与离散对偶（12-21）
+
+- [计算最优传输](slides/OT1.pdf)中，Monge 模型把每个源点映射到一个目标点，Kantorovich 模型允许把同一源点的质量分给多个目标点。
+- 离散情形中，传输计划 $P$ 的元素非负，行和等于供给量 $a$，列和等于需求量 $b$。目标是最小化总运输成本 $\sum_{i,j} C_{ij}P_{ij}$。
+- 对偶势满足 $f_i+g_j\le C_{ij}$。若原问题和对偶问题均可行，且所有 $P_{ij}>0$ 的位置都取等号，就可以用互补松弛验证最优性。
+- 一维等权样本可分别排序后逐一配对。对配对距离的 $p$ 次方求平均，再取 $p$ 次方根，得到 Wasserstein 距离 $W_p$。
+
+## 第 13 讲 · 熵正则化、Sinkhorn 迭代与重心（12-23）
+
+- [第二讲课件](slides/OT_2.pptx)讨论熵正则化。给定代价矩阵和正则化参数 $\varepsilon>0$，构造核矩阵 $K_{ij}=\exp(-C_{ij}/\varepsilon)$。
+- Sinkhorn 迭代先更新 $u \leftarrow a \oslash (Kv)$，再用新的 $u$ 更新 $v \leftarrow b \oslash (K^\top u)$，其中 $\oslash$ 表示逐元素相除。
+- 由 $P=\operatorname{diag}(u)K\operatorname{diag}(v)$ 还原传输计划。一轮迭代后，行和与列和未必同时满足要求，要分别检查。
+- Wasserstein 重心用一个分布概括多个分布。比较颜色迁移和分布插值的例子，观察质量在不同位置之间如何移动。
+
+以上两讲对应[考试大纲第 3 页模块六](高级机器学习考试大纲.pdf#page=3)。
