@@ -2,7 +2,7 @@
 
 2026 年秋季学期 · MLsys / System4AI
 
-- [逐讲复习要点](review-notes.md) · 按 13 讲汇总课堂核心内容。
+- [逐讲复习要点](review-notes.md) · 按 14 讲汇总课堂核心内容。
 - [不考与考试口径](exam-scope.md) · 5 条明确不考、11 条弱表述，附老师课堂点名过的高频考点。
 
 ## 课件
@@ -24,18 +24,19 @@
 | 10 | [并行化与训练（一）](slides/10-model-parallelism-1.pdf) |
 | 11 | [并行化与训练（二）](slides/11-model-parallelism-2.pdf) |
 | 12 | [大语言模型推理服务（一）](slides/12-llm-serving-1.pdf) |
+| 13 | [大语言模型推理服务（二）](slides/13-llm-serving-2.pdf) |
 
-11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。12 月 10 日课堂涉及第 12 讲第 37–42 页的前缀缓存与 Mooncake。
+11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。12 月 10 日课堂涉及第 12 讲第 37–42 页的前缀缓存与 Mooncake。12 月 17 日和 24 日的推理服务内容均对应编号为 13 的课件，包括权重量化、分块预填充、推测解码、树形验证和 CUDA Graph。
 
 ## 期末考试
 
-2027 年 1 月 7 日（周四）09:30–11:30，401 教室，闭卷。
+2027 年 1 月 7 日（周四）09:30–11:30，401 教室，闭卷。范围以课件为准，详见 [12 月 24 日复习提示](exam-scope.md#12-月-24-日复习提示)。
 
 ## 课堂小测
 
 [10 月 29 日随堂小测及解答（PDF）](quizzes/02-04-classroom-quiz-with-solutions.pdf) · 第 02–04 讲，自动微分、硬件加速与 CUDA 编程。
 
-[12 月 17 日第二次课堂小测（题面）](quizzes/2026-12-17-classroom-quiz.md) · 第 06–12 讲，闭卷 30 分钟，11 题共 50 分。成绩不计入总评，但影响出勤考核。
+[12 月 17 日第二次课堂小测（题面）](quizzes/2026-12-17-classroom-quiz.md) · [题目与解答（PDF）](quizzes/06-12-classroom-quiz-with-solutions.pdf) · 第 06–12 讲，闭卷 30 分钟，11 题共 50 分。成绩不计入总评，但影响出勤考核。
 
 ### 12 月 17 日小测复习题
 
@@ -62,4 +63,4 @@
 
 ## 第二次作业 · 集合通信
 
-[作业材料与提交要求](assignments/02-collective-communications/)
+[作业材料与提交要求](assignments/02-collective-communications/) · 已截止，评分完成。

@@ -5,7 +5,7 @@
 | 课程 | 资料 |
 | --- | --- |
 | [信息科学理论](courses/information-theory/) | 课件、教材、课堂小测、逐讲要点、不考索引、阅读对照 |
-| [人工智能系统](courses/ai-systems/) | 课件（00–12）、课堂小测及解答、两次作业与原始材料、逐讲要点、不考索引 |
+| [人工智能系统](courses/ai-systems/) | 课件（00–13）、课堂小测及解答、两次作业与原始材料、逐讲要点、不考索引 |
 | [高级机器学习及深度学习应用](courses/advanced-machine-learning/) | 课件（11 月 11 日至 12 月 16 日，共 12 份）、逐讲要点、不考索引 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案、逐讲要点、不考索引 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录 |
@@ -35,7 +35,7 @@
 | 课程 | 事项 | 时间 |
 | --- | --- | --- |
 | 人工智能系统（MLSys） | [第一次作业（CSA）](courses/ai-systems/assignments/01-csa/)提交截止 | 2026 年 11 月 15 日（周日）23:59:59（已截止） |
-| 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（北京时间） |
-| 人工智能系统（MLSys） | [第二次课堂小测](courses/ai-systems/quizzes/2026-12-17-classroom-quiz.md) · 自拟模拟卷 [A](courses/ai-systems/quizzes/2026-12-17-practice.html) / [B](courses/ai-systems/quizzes/2026-12-17-practice-b.html) | 2026 年 12 月 17 日（周四，已举行） |
+| 人工智能系统（MLSys） | [第二次作业（集合通信）](courses/ai-systems/assignments/02-collective-communications/)提交截止 | 2026 年 12 月 20 日 23:59:59（已截止，评分完成） |
+| 人工智能系统（MLSys） | [第二次课堂小测](courses/ai-systems/quizzes/2026-12-17-classroom-quiz.md) · [题目与解答](courses/ai-systems/quizzes/06-12-classroom-quiz-with-solutions.pdf) · 自拟模拟卷 [A](courses/ai-systems/quizzes/2026-12-17-practice.html) / [B](courses/ai-systems/quizzes/2026-12-17-practice-b.html) | 2026 年 12 月 17 日（周四，已举行） |
 | 数值计算 | [第五章至第七章作业](courses/numerical-calculation/assignments/chapters-5-7/)提交截止 | 2026 年 12 月 4 日 24:00（12 月 5 日 00:00，已截止） |
 | 偏微分方程数值解 | [项目作业要求与提交](courses/pde-numerical-methods/#项目作业) | 2027 年 1 月 7 日前 |
