@@ -14,7 +14,7 @@
 
 ## 课堂回放
 
-- [课堂回放索引](https://sii-czxy.feishu.cn/docx/D6lfd5KMaobFXAxzboKcKleUnsh) · 6 门课程，共 51 条回放。请使用学院飞书账号查看。
+- [课堂回放索引](https://sii-czxy.feishu.cn/docx/D6lfd5KMaobFXAxzboKcKleUnsh) · 6 门课程，共 56 条回放。请使用学院飞书账号查看。
 - [飞书录课转妙记](skills/) · 按日期合并分段录像，补齐个人妙记并生成课程索引。
 
 ## 期末考试
