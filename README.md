@@ -9,7 +9,7 @@
 | [高级机器学习及深度学习应用](courses/advanced-machine-learning/) | 课件（11 月 11 日至 12 月 23 日，共 14 份）、[考试大纲](courses/advanced-machine-learning/高级机器学习考试大纲.pdf)、逐讲要点、不考索引 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案、逐讲要点、不考索引 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录 |
-| [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | 课程网站、组队、评测与复现要求、逐讲要点、不考索引 |
+| [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | [讲义](courses/convex-and-nonlinear-optimization/#课程讲义)、课程网站、组队、评测与复现要求、逐讲要点、不考索引 |
 | [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、手写讲义、课件、示例代码、项目作业与考核要求 |
 
 ## 课堂回放
@@ -23,7 +23,7 @@
 
 | 日期 | 时间 | 课程 | 教室 | 考试形式 |
 | --- | --- | --- | --- | --- |
-| 1 月 5 日（周二） | 08:55–11:30 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/#期末考试) | 401 | 半开卷，可带 A4 手写笔记 |
+| 1 月 5 日（周二） | 08:55–11:30 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/#期末考试) | 401 | 半开卷，可带一张 A4 纸，不限手写 |
 | 1 月 6 日（周三） | 13:30–15:30 | [信息科学理论](courses/information-theory/#期末考试) | 401、201 | 闭卷笔试，可用中文或英文作答 |
 | 1 月 7 日（周四） | 09:30–11:30 | [人工智能系统](courses/ai-systems/#期末考试) | 401 | 闭卷 |
 | 1 月 8 日（周五） | 15:00–17:00 | [数值计算](courses/numerical-calculation/#期末考试) | 401 | 闭卷笔试 |
