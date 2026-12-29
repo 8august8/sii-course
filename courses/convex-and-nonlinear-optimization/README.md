@@ -25,6 +25,11 @@
 | [凸优化、KKT 条件、梯度下降与临界批量大小](slides/KKT与梯度递降.pdf) | 44 |
 | [Warmup、统一范数优化器框架与 Muon](slides/Warmup、统一范数优化器框架与Muon.pdf) | 147 |
 
+**HTML 讲义**（下载后用浏览器打开）
+
+- [大模型训练中的尺度与超参数迁移](https://github.com/8august8/sii-course/releases/download/convex-optimization-2026-12-29/scaling-and-hyperparameter-transfer.html)（117 MiB）
+- [现代深度学习优化的实用理论](https://github.com/8august8/sii-course/releases/download/convex-optimization-2026-12-29/practical-theory-of-deep-learning-optimization.html)（连续视频讲义，188 MiB）
+
 ## 课后习题
 
 《最优化手算与推导》共 40 题，每题 2 问。[原题 PDF（15 页）](exercises/最优化手算与推导40题.pdf)
