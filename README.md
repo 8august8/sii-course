@@ -9,7 +9,7 @@
 | [高级机器学习及深度学习应用](courses/advanced-machine-learning/) | 课件（11 月 11 日至 12 月 23 日，共 14 份）、[考试大纲](courses/advanced-machine-learning/高级机器学习考试大纲.pdf)、逐讲要点、不考索引 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案、逐讲要点、不考索引 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录、考核方式与期末论文要求 |
-| [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | [讲义](courses/convex-and-nonlinear-optimization/#课程讲义)、课程网站、组队、评测与复现要求、逐讲要点、不考索引 |
+| [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | [讲义](courses/convex-and-nonlinear-optimization/#课程讲义)、[课后习题与非官方参考答案](courses/convex-and-nonlinear-optimization/#课后习题)、课程网站、组队、评测与复现要求、逐讲要点、不考索引 |
 | [偏微分方程数值解](courses/pde-numerical-methods/) | 课程安排、手写讲义、课件、示例代码、项目作业与考核要求 |
 
 ## 课堂回放
