@@ -14,6 +14,12 @@
 
 考试范围以课件为准，尽量覆盖各章，重点是课程前半段的信息论。
 
+[课程参考练习题（飞书）](https://dcnm1csmyhw7.feishu.cn/share/base/webpage/shrcnsAra67XIgGbfrihtQFNYrf)
+
+## 成绩构成
+
+平时成绩与期末考试各占 50%。平时成绩包括课堂测验、考勤等。**若期末成绩高于平时成绩，总评直接取期末成绩。** 详见[《课程概述》第 3 页](slides/Lect.01-课程概述.pdf#page=3)。
+
 ## 参考书目
 
 1. Raymond W. Yeung. [*Information Theory and Network Coding*](books/Information%20Theory%20and%20Network%20Coding.pdf). 2007 年 11 月 15 日草稿。
