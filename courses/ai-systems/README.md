@@ -32,11 +32,17 @@
 
 2027 年 1 月 7 日（周四）09:30–11:30，401 教室，闭卷。范围以课件为准，详见 [12 月 24 日复习提示](exam-scope.md#12-月-24-日复习提示)。
 
+## 成绩构成
+
+出勤占 10%，两次作业各占 20%，期末考试占 50%。详见[《课程介绍》第 29 页](slides/00-course-introduction.pdf#page=29)。
+
+两次课堂小测的分数均不直接计入总评，但会影响出勤考核。第一次无故缺勤予以警告，第二次出勤分减半，第三次出勤分为零。
+
 ## 课堂小测
 
 [10 月 29 日随堂小测及解答（PDF）](quizzes/02-04-classroom-quiz-with-solutions.pdf) · 第 02–04 讲，自动微分、硬件加速与 CUDA 编程。
 
-[12 月 17 日第二次课堂小测（题面）](quizzes/2026-12-17-classroom-quiz.md) · [题目与解答（PDF）](quizzes/06-12-classroom-quiz-with-solutions.pdf) · 第 06–12 讲，闭卷 30 分钟，11 题共 50 分。成绩不计入总评，但影响出勤考核。
+[12 月 17 日第二次课堂小测（题面）](quizzes/2026-12-17-classroom-quiz.md) · [题目与解答（PDF）](quizzes/06-12-classroom-quiz-with-solutions.pdf) · 第 06–12 讲，闭卷 30 分钟，11 题共 50 分。
 
 ### 12 月 17 日小测复习题
 
