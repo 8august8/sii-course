@@ -5,12 +5,12 @@
 ## 最近更新
 
 <!-- 按发布日期倒序保留至多 6 条重要更新，优先展示妙记、题解、复习资料和考核变动。常规课件更新只写入课程页。 -->
+- 【2026.12.29】补充[高级机器学习两套习题卷、参考答案与评分标准](courses/advanced-machine-learning/exercises/)。
 - 【2026.12.29】补充[凸优化 40 道课后习题与非官方参考答案](courses/convex-and-nonlinear-optimization/exercises/)（MD、PDF、HTML）。
 - 【2026.12.29】汇总[六门课程的成绩构成与期末考试安排](#期末考试)。
 - 【2026.12.27】更新[六门课程的课堂回放与飞书妙记](#课堂回放)，共 56 条，覆盖至 12 月 24 日。
 - 【2026.12.27】补充人工智能系统[第二次课堂小测题目与解答](courses/ai-systems/quizzes/06-12-classroom-quiz-with-solutions.pdf)。
 - 【2026.12.23】补充[五门课程的逐讲复习要点与考试范围](#课程资料)，标出课堂明确提到的不考内容。感谢 [@Recqvq](https://github.com/Recqvq) 的 [PR #1](https://github.com/8august8/sii-course/pull/1)。
-- 【2026.12.21】发布[飞书录课转妙记 Skill](skills/)，支持合并分段录课、补转妙记和生成索引。
 
 ## 课程资料
 
@@ -18,7 +18,7 @@
 | --- | --- |
 | [信息科学理论](courses/information-theory/) | 课件、教材、课堂小测、逐讲要点、不考索引、阅读对照 |
 | [人工智能系统](courses/ai-systems/) | 课件（00–13）、课堂小测及解答、两次作业与原始材料、逐讲要点、不考索引 |
-| [高级机器学习及深度学习应用](courses/advanced-machine-learning/) | 课件（11 月 11 日至 12 月 23 日，共 14 份）、[考试大纲](courses/advanced-machine-learning/高级机器学习考试大纲.pdf)、逐讲要点、不考索引 |
+| [高级机器学习及深度学习应用](courses/advanced-machine-learning/) | 课件（11 月 11 日至 12 月 23 日，共 14 份）、[考试大纲](courses/advanced-machine-learning/高级机器学习考试大纲.pdf)、[习题卷、参考答案与评分标准](courses/advanced-machine-learning/#习题卷)、逐讲要点、不考索引 |
 | [数值计算](courses/numerical-calculation/) | 教材、课件、第五至第七章作业及参考答案、逐讲要点、不考索引 |
 | [中国马克思主义与当代](courses/chinese-marxism/) | 周五班课堂转录、考核方式与期末论文要求 |
 | [凸优化与非线性优化](courses/convex-and-nonlinear-optimization/) | [讲义](courses/convex-and-nonlinear-optimization/#课程讲义)、[课后习题与非官方参考答案](courses/convex-and-nonlinear-optimization/#课后习题)、课程网站、组队、评测与复现要求、逐讲要点、不考索引 |
