@@ -25,6 +25,7 @@
 | 11 | [并行化与训练（二）](slides/11-model-parallelism-2.pdf) |
 | 12 | [大语言模型推理服务（一）](slides/12-llm-serving-1.pdf) |
 | 13 | [大语言模型推理服务（二）](slides/13-llm-serving-2.pdf) |
+| 14 | [大语言模型的强化学习后训练](slides/14-post-training.pdf) |
 
 11 月 19 日，第 09 讲讲到分布式互联与集合通信导论。12 月 10 日课堂涉及第 12 讲第 37–42 页的前缀缓存与 Mooncake。12 月 17 日和 24 日的推理服务内容均对应编号为 13 的课件，包括权重量化、分块预填充、推测解码、树形验证和 CUDA Graph。
 
