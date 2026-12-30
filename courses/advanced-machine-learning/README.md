@@ -47,3 +47,4 @@
 | 12 月 16 日 | [Transformer](slides/Transformer.pdf) | 182 |
 | 12 月 21 日 | [计算最优传输](slides/OT1.pdf) | 66 |
 | 12 月 23 日 | [最优传输与量子最优传输（PPTX）](slides/OT_2.pptx) | 145 |
+| 12 月 29 日 | [因果学习（三）：干预、因果效应识别与反事实](slides/因果学习第三讲.pdf) | 40 |
