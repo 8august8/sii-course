@@ -9,7 +9,7 @@
 | 1 | 12 月 3 日 | 神经微分方程及其最优控制。手写讲义《残差网络与神经微分方程》由孙琪编写，共 7 页。[本地 PDF](slides/残差网络与神经微分方程.pdf) · [作者原件](https://github.com/q1sun/Tutorial-AI4SC-SC4AI/blob/a7bcfb70ad2dc1e94c195875d5716e2fb5fe2fb9/Lect4-SC4AI-%E7%A5%9E%E7%BB%8F%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%80%E4%BC%98%E6%8E%A7%E5%88%B6%E9%97%AE%E9%A2%98/0.%20%E8%AF%BE%E5%A0%82%E8%AE%B2%E4%B9%89/%E6%AE%8B%E5%B7%AE%E7%BD%91%E7%BB%9C%E4%B8%8E%E7%A5%9E%E7%BB%8F%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B.pdf) |
 | 2 | 12 月 10 日 | 机器学习求解简谐振动问题 · [手写讲义](slides/%E6%89%8B%E5%86%99%E7%AC%94%E8%AE%B0-%E9%98%BB%E5%B0%BC%E7%AE%80%E8%B0%90%E8%BF%90%E5%8A%A8.pdf) · [示例代码](#简谐振动) |
 | 3 | 12 月 17 日 | 双曲守恒律的机器学习求解 · [手写讲义](slides/%E5%8F%8C%E6%9B%B2%E5%AE%88%E6%81%92%E5%BE%8B%E6%96%B9%E7%A8%8B%E7%9A%84%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%A7%A3%E6%B3%95.pdf) · [课件](slides/slides-LELM-HCLs.pdf) · [示例代码](#交通流) |
-| 4 | 12 月 24 日 | 椭圆型方程的算子学习求解 |
+| 4 | 12 月 24 日 | 椭圆型方程的算子学习方法 · [手写讲义](slides/椭圆型方程的算子学习方法.pdf) · [课件](slides/slides-SgEncd-Greens-Fcns.pdf) · [学生版 Notebook](notebooks/green-function/基于格林函数的椭圆型方程快速求解器%20-%20学生.ipynb) |
 | 5 | 12 月 31 日 | 陈小杨老师授课，主题待公布 |
 
 [课程资料仓库](https://github.com/q1sun/Tutorial-AI4SC-SC4AI) · [课程安排与作业要求](https://github.com/q1sun/Tutorial-AI4SC-SC4AI/blob/main/README.md)
