@@ -2,17 +2,17 @@
 
 2026 年秋季学期
 
-- [课件](slides/) · 课程概述（01）、信息度量（02a–02c）、信息论选讲之一（03a–03b）、信息论选讲之二（04）、[率失真理论（05）](slides/Lect.05-率失真理论.pdf)、最小描述长度（[06a](slides/Lect.06a-MDL.pdf)、[06b](slides/Lect.06b-MDL.pdf)）、[Fisher 信息（07）](slides/Lect.07-Fisher-Information.pdf)、[信号处理之一（08）](slides/Lect.08-信号处理之一.pdf)、[信号处理之二（09）](slides/Lect.09-信号处理之二.pdf)、[卡尔曼滤波（10）](slides/Lect.10-卡尔曼滤波.pdf)、[量子信息学（11）](slides/Lect.11-量子信息学.pdf)
+- [课件](slides/) · 课程概述（01）、信息度量（02a–02c）、信息论选讲之一（03a–03b）、信息论选讲之二（04）、[率失真理论（05）](slides/Lect.05-率失真理论.pdf)、最小描述长度（[06a](slides/Lect.06a-MDL.pdf)、[06b](slides/Lect.06b-MDL.pdf)）、[Fisher 信息（07）](slides/Lect.07-Fisher-Information.pdf)、[信号处理之一（08）](slides/Lect.08-信号处理之一.pdf)、[信号处理之二（09）](slides/Lect.09-信号处理之二.pdf)、[卡尔曼滤波（10）](slides/Lect.10-卡尔曼滤波.pdf)、[量子信息学（11）](slides/Lect.11-量子信息学.pdf)、[研究介绍（13）](slides/Lect.13-研究介绍.pdf)
 - [课堂小测](quizzes.md) · Quiz 01 按回忆记录，Quiz 02–06 据课堂投影照片转录，Quiz 07–08 按题面文本收录，Quiz 09–12 据课堂投影照片转录，Quiz 13 按题面文本收录。
-- [逐讲复习要点](review-notes.md) · 按 13 讲汇总课堂核心内容。
-- [不考与弱要求索引](exam-scope.md) · 依据第 1–13 讲课堂录像整理：1 条明确不考、25 条“了解即可 / 不要求”弱表述，附老师给出的正面考试口径。
+- [逐讲复习要点](review-notes.md) · 按 14 讲汇总课堂核心内容。
+- [不考与弱要求索引](exam-scope.md) · 前 13 讲整理出 1 条明确不考、25 条“了解即可 / 不要求”弱表述，另附第 14 讲的期末复习提示。
 - 第 08 讲课后参考：[傅里叶变换演示（BrainStation）](https://www.youtube.com/watch?v=PcYFnVBS_bg)。
 
 ## 期末考试
 
 2027 年 1 月 6 日（周三）13:30–15:30，401、201 教室，闭卷笔试，可用中文或英文作答。
 
-考试范围以课件为准，尽量覆盖各章，重点是课程前半段的信息论。
+考试范围以课件为准，尽量覆盖各章，重点是课程前半段的信息论。见[12 月 30 日复习提示](exam-scope.md#12-月-30-日复习提示)。
 
 [课程参考练习题（飞书）](https://dcnm1csmyhw7.feishu.cn/share/base/webpage/shrcnsAra67XIgGbfrihtQFNYrf)
 
