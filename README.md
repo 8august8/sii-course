@@ -5,10 +5,10 @@
 ## 最近更新
 
 <!-- 按发布日期倒序保留至多 6 条重要更新，优先展示妙记、题解、复习资料和考核变动。常规课件更新只写入课程页。 -->
+- 【2026.12.31】更新[课堂回放与飞书妙记](#课堂回放)，新增 AI 工程学，现覆盖 7 门课程、76 次课。
 - 【2026.12.29】补充[高级机器学习两套习题卷、参考答案与评分标准](courses/advanced-machine-learning/exercises/)。
 - 【2026.12.29】补充[凸优化 40 道课后习题与非官方参考答案](courses/convex-and-nonlinear-optimization/exercises/)（MD、PDF、HTML）。
 - 【2026.12.29】汇总[六门课程的成绩构成与期末考试安排](#期末考试)。
-- 【2026.12.27】更新[六门课程的课堂回放与飞书妙记](#课堂回放)，共 56 条，覆盖至 12 月 24 日。
 - 【2026.12.27】补充人工智能系统[第二次课堂小测题目与解答](courses/ai-systems/quizzes/06-12-classroom-quiz-with-solutions.pdf)。
 - 【2026.12.23】补充[五门课程的逐讲复习要点与考试范围](#课程资料)，标出课堂明确提到的不考内容。感谢 [@Recqvq](https://github.com/Recqvq) 的 [PR #1](https://github.com/8august8/sii-course/pull/1)。
 
@@ -26,7 +26,7 @@
 
 ## 课堂回放
 
-- [课堂回放索引](https://sii-czxy.feishu.cn/docx/D6lfd5KMaobFXAxzboKcKleUnsh) · 6 门课程，共 56 条回放。请使用学院飞书账号查看。
+- [课堂回放索引](https://sii-czxy.feishu.cn/docx/D6lfd5KMaobFXAxzboKcKleUnsh) · 7 门课程，共 76 条回放。请使用学院飞书账号查看。
 - [飞书录课转妙记](skills/) · 按日期合并分段录像，补齐个人妙记并生成课程索引。
 
 ## 期末考试
